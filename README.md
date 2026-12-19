@@ -3,8 +3,10 @@
 A free, open-source iPhone and iPad app for learning Japanese from JLPT N5 to N2, with a study deer who helps along the way.
 
 <p>
-  <img src="docs/screenshots/upload-6bb3aa7355376434.png" alt="Chatting with the study deer in Japanese" width="280">
-  <img src="docs/screenshots/upload-d2736eb79ccc4d17.png" alt="The stamp book of study milestones" width="280">
+  <img src="docs/screenshots/upload-56c9fc0ca1dbf0cf.png" alt="The Home screen with the daily goal, study days and Continue N5" width="200">
+  <img src="docs/screenshots/upload-6ab0dcafb2277e81.png" alt="A flashcard for 水 (みず, water) with an example sentence" width="200">
+  <img src="docs/screenshots/upload-d66e7c65a582d2a9.png" alt="Stroke order for 水" width="200">
+  <img src="docs/screenshots/upload-6bb3aa7355376434.png" alt="Chatting with the study deer in Japanese" width="200">
 </p>
 
 Website: https://lightkamehamehaaa.github.io/senpai/
