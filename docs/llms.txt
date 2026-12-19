@@ -1,0 +1,27 @@
+# Senpai
+
+> Senpai is a free, open-source app for learning Japanese on iPhone and iPad, from your first hiragana to JLPT N2. It is made by Moosa Baig and released under the MIT licence. It is not on the App Store yet; people build it onto their own device with Xcode on a Mac, using a free Apple ID.
+
+What the app includes:
+
+- Hiragana and katakana with animated stroke order and printable practice sheets
+- 1,116 kanji with on'yomi, kun'yomi, example words and stroke order (stroke data from KanjiVG, CC BY-SA 3.0)
+- 951 words and 177 grammar points from JLPT N5 to N2, each grammar point with exercises
+- Spaced-repetition flashcards using the FSRS method
+- 36 N3 reading passages and short illustrated stories, with furigana and rōmaji on tap
+- An N5 mock test
+- Speaking practice checked by on-device speech recognition
+- Chats with a study deer mascot; free AI chat runs on the device (Apple Intelligence, or an optional free model download)
+- App menus in English and 16 other languages; lessons are in English
+
+Requirements: iPhone or iPad on iOS 18 or later. Building it needs a Mac with Apple silicon and Xcode 26 or later.
+
+Privacy: no accounts, ads, analytics or tracking. Progress and speech stay on the device. The only internet use is the optional AI model download from Hugging Face.
+
+JLPT levels are used to describe difficulty only. Senpai is not affiliated with the JLPT organisers, any textbook publisher, or Apple.
+
+## Links
+
+- [Website](https://lightkamehamehaaa.github.io/senpai/): what the app does and how to get it
+- [Privacy policy](https://lightkamehamehaaa.github.io/senpai/privacy.html)
+- [Source code and install guide](https://github.com/Lightkamehamehaaa/senpai): README with step-by-step build instructions
