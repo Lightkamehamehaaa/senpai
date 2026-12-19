@@ -1,0 +1,2154 @@
+{
+ "groups": [
+  {
+   "id": "vowels",
+   "name": "Vowels"
+  },
+  {
+   "id": "k",
+   "name": "K row"
+  },
+  {
+   "id": "s",
+   "name": "S row"
+  },
+  {
+   "id": "t",
+   "name": "T row"
+  },
+  {
+   "id": "n",
+   "name": "N row"
+  },
+  {
+   "id": "h",
+   "name": "H row"
+  },
+  {
+   "id": "m",
+   "name": "M row"
+  },
+  {
+   "id": "y",
+   "name": "Y row"
+  },
+  {
+   "id": "r",
+   "name": "R row"
+  },
+  {
+   "id": "w",
+   "name": "W row and n"
+  },
+  {
+   "id": "g",
+   "name": "G row"
+  },
+  {
+   "id": "z",
+   "name": "Z row"
+  },
+  {
+   "id": "d",
+   "name": "D row"
+  },
+  {
+   "id": "b",
+   "name": "B row"
+  },
+  {
+   "id": "p",
+   "name": "P row"
+  },
+  {
+   "id": "y1",
+   "name": "Kya and sha"
+  },
+  {
+   "id": "y2",
+   "name": "Cha, nya and hya"
+  },
+  {
+   "id": "y3",
+   "name": "Mya and rya"
+  },
+  {
+   "id": "y4",
+   "name": "Gya and ja"
+  },
+  {
+   "id": "y5",
+   "name": "Bya and pya"
+  }
+ ],
+ "items": [
+  {
+   "id": "h-vowels-1",
+   "script": "hiragana",
+   "group": "vowels",
+   "kana": "あ",
+   "romaji": "a",
+   "example": "あめ",
+   "exampleRomaji": "ame",
+   "exampleMeaning": "rain",
+   "image": "rain"
+  },
+  {
+   "id": "h-vowels-2",
+   "script": "hiragana",
+   "group": "vowels",
+   "kana": "い",
+   "romaji": "i",
+   "example": "いぬ",
+   "exampleRomaji": "inu",
+   "exampleMeaning": "dog"
+  },
+  {
+   "id": "h-vowels-3",
+   "script": "hiragana",
+   "group": "vowels",
+   "kana": "う",
+   "romaji": "u",
+   "example": "うみ",
+   "exampleRomaji": "umi",
+   "exampleMeaning": "sea"
+  },
+  {
+   "id": "h-vowels-4",
+   "script": "hiragana",
+   "group": "vowels",
+   "kana": "え",
+   "romaji": "e",
+   "example": "えき",
+   "exampleRomaji": "eki",
+   "exampleMeaning": "station",
+   "image": "station"
+  },
+  {
+   "id": "h-vowels-5",
+   "script": "hiragana",
+   "group": "vowels",
+   "kana": "お",
+   "romaji": "o",
+   "example": "おかし",
+   "exampleRomaji": "okashi",
+   "exampleMeaning": "sweets",
+   "tip": "Looks a little like あ, but お has a separate dot at the top right."
+  },
+  {
+   "id": "k-vowels-1",
+   "script": "katakana",
+   "group": "vowels",
+   "kana": "ア",
+   "romaji": "a",
+   "example": "アイス",
+   "exampleRomaji": "aisu",
+   "exampleMeaning": "ice cream",
+   "tip": "Looks like マ, but ア has a short stroke reaching down on the left."
+  },
+  {
+   "id": "k-vowels-2",
+   "script": "katakana",
+   "group": "vowels",
+   "kana": "イ",
+   "romaji": "i",
+   "example": "イギリス",
+   "exampleRomaji": "igirisu",
+   "exampleMeaning": "Britain"
+  },
+  {
+   "id": "k-vowels-3",
+   "script": "katakana",
+   "group": "vowels",
+   "kana": "ウ",
+   "romaji": "u",
+   "example": "ウール",
+   "exampleRomaji": "ūru",
+   "exampleMeaning": "wool"
+  },
+  {
+   "id": "k-vowels-4",
+   "script": "katakana",
+   "group": "vowels",
+   "kana": "エ",
+   "romaji": "e",
+   "example": "エレベーター",
+   "exampleRomaji": "erebētā",
+   "exampleMeaning": "lift, elevator"
+  },
+  {
+   "id": "k-vowels-5",
+   "script": "katakana",
+   "group": "vowels",
+   "kana": "オ",
+   "romaji": "o",
+   "example": "オレンジ",
+   "exampleRomaji": "orenji",
+   "exampleMeaning": "orange"
+  },
+  {
+   "id": "h-k-1",
+   "script": "hiragana",
+   "group": "k",
+   "kana": "か",
+   "romaji": "ka",
+   "example": "かさ",
+   "exampleRomaji": "kasa",
+   "exampleMeaning": "umbrella"
+  },
+  {
+   "id": "h-k-2",
+   "script": "hiragana",
+   "group": "k",
+   "kana": "き",
+   "romaji": "ki",
+   "example": "きって",
+   "exampleRomaji": "kitte",
+   "exampleMeaning": "postage stamp"
+  },
+  {
+   "id": "h-k-3",
+   "script": "hiragana",
+   "group": "k",
+   "kana": "く",
+   "romaji": "ku",
+   "example": "くつ",
+   "exampleRomaji": "kutsu",
+   "exampleMeaning": "shoes"
+  },
+  {
+   "id": "h-k-4",
+   "script": "hiragana",
+   "group": "k",
+   "kana": "け",
+   "romaji": "ke",
+   "example": "けむり",
+   "exampleRomaji": "kemuri",
+   "exampleMeaning": "smoke"
+  },
+  {
+   "id": "h-k-5",
+   "script": "hiragana",
+   "group": "k",
+   "kana": "こ",
+   "romaji": "ko",
+   "example": "こども",
+   "exampleRomaji": "kodomo",
+   "exampleMeaning": "child"
+  },
+  {
+   "id": "k-k-1",
+   "script": "katakana",
+   "group": "k",
+   "kana": "カ",
+   "romaji": "ka",
+   "example": "カメラ",
+   "exampleRomaji": "kamera",
+   "exampleMeaning": "camera"
+  },
+  {
+   "id": "k-k-2",
+   "script": "katakana",
+   "group": "k",
+   "kana": "キ",
+   "romaji": "ki",
+   "example": "キロ",
+   "exampleRomaji": "kiro",
+   "exampleMeaning": "kilo"
+  },
+  {
+   "id": "k-k-3",
+   "script": "katakana",
+   "group": "k",
+   "kana": "ク",
+   "romaji": "ku",
+   "example": "クラス",
+   "exampleRomaji": "kurasu",
+   "exampleMeaning": "class"
+  },
+  {
+   "id": "k-k-4",
+   "script": "katakana",
+   "group": "k",
+   "kana": "ケ",
+   "romaji": "ke",
+   "example": "ケーキ",
+   "exampleRomaji": "kēki",
+   "exampleMeaning": "cake"
+  },
+  {
+   "id": "k-k-5",
+   "script": "katakana",
+   "group": "k",
+   "kana": "コ",
+   "romaji": "ko",
+   "example": "コーヒー",
+   "exampleRomaji": "kōhī",
+   "exampleMeaning": "coffee",
+   "image": "cafe"
+  },
+  {
+   "id": "h-s-1",
+   "script": "hiragana",
+   "group": "s",
+   "kana": "さ",
+   "romaji": "sa",
+   "example": "さかな",
+   "exampleRomaji": "sakana",
+   "exampleMeaning": "fish",
+   "tip": "Don't mix it up with ち, which faces the other way."
+  },
+  {
+   "id": "h-s-2",
+   "script": "hiragana",
+   "group": "s",
+   "kana": "し",
+   "romaji": "shi",
+   "example": "しお",
+   "exampleRomaji": "shio",
+   "exampleMeaning": "salt"
+  },
+  {
+   "id": "h-s-3",
+   "script": "hiragana",
+   "group": "s",
+   "kana": "す",
+   "romaji": "su",
+   "example": "すし",
+   "exampleRomaji": "sushi",
+   "exampleMeaning": "sushi"
+  },
+  {
+   "id": "h-s-4",
+   "script": "hiragana",
+   "group": "s",
+   "kana": "せ",
+   "romaji": "se",
+   "example": "せかい",
+   "exampleRomaji": "sekai",
+   "exampleMeaning": "world"
+  },
+  {
+   "id": "h-s-5",
+   "script": "hiragana",
+   "group": "s",
+   "kana": "そ",
+   "romaji": "so",
+   "example": "そら",
+   "exampleRomaji": "sora",
+   "exampleMeaning": "sky"
+  },
+  {
+   "id": "k-s-1",
+   "script": "katakana",
+   "group": "s",
+   "kana": "サ",
+   "romaji": "sa",
+   "example": "サラダ",
+   "exampleRomaji": "sarada",
+   "exampleMeaning": "salad"
+  },
+  {
+   "id": "k-s-2",
+   "script": "katakana",
+   "group": "s",
+   "kana": "シ",
+   "romaji": "shi",
+   "example": "シャツ",
+   "exampleRomaji": "shatsu",
+   "exampleMeaning": "shirt",
+   "tip": "シ and ツ look alike: the strokes of シ point up from the left, those of ツ come down from the top."
+  },
+  {
+   "id": "k-s-3",
+   "script": "katakana",
+   "group": "s",
+   "kana": "ス",
+   "romaji": "su",
+   "example": "スプーン",
+   "exampleRomaji": "supūn",
+   "exampleMeaning": "spoon"
+  },
+  {
+   "id": "k-s-4",
+   "script": "katakana",
+   "group": "s",
+   "kana": "セ",
+   "romaji": "se",
+   "example": "セーター",
+   "exampleRomaji": "sētā",
+   "exampleMeaning": "sweater, jumper"
+  },
+  {
+   "id": "k-s-5",
+   "script": "katakana",
+   "group": "s",
+   "kana": "ソ",
+   "romaji": "so",
+   "example": "ソファ",
+   "exampleRomaji": "sofa",
+   "exampleMeaning": "sofa",
+   "tip": "ソ and ン look alike: the long stroke of ソ comes down from the top, the one of ン goes up from the bottom."
+  },
+  {
+   "id": "h-t-1",
+   "script": "hiragana",
+   "group": "t",
+   "kana": "た",
+   "romaji": "ta",
+   "example": "たまご",
+   "exampleRomaji": "tamago",
+   "exampleMeaning": "egg"
+  },
+  {
+   "id": "h-t-2",
+   "script": "hiragana",
+   "group": "t",
+   "kana": "ち",
+   "romaji": "chi",
+   "example": "ちず",
+   "exampleRomaji": "chizu",
+   "exampleMeaning": "map",
+   "image": "map"
+  },
+  {
+   "id": "h-t-3",
+   "script": "hiragana",
+   "group": "t",
+   "kana": "つ",
+   "romaji": "tsu",
+   "example": "つき",
+   "exampleRomaji": "tsuki",
+   "exampleMeaning": "moon"
+  },
+  {
+   "id": "h-t-4",
+   "script": "hiragana",
+   "group": "t",
+   "kana": "て",
+   "romaji": "te",
+   "example": "てがみ",
+   "exampleRomaji": "tegami",
+   "exampleMeaning": "letter"
+  },
+  {
+   "id": "h-t-5",
+   "script": "hiragana",
+   "group": "t",
+   "kana": "と",
+   "romaji": "to",
+   "example": "とり",
+   "exampleRomaji": "tori",
+   "exampleMeaning": "bird"
+  },
+  {
+   "id": "k-t-1",
+   "script": "katakana",
+   "group": "t",
+   "kana": "タ",
+   "romaji": "ta",
+   "example": "タクシー",
+   "exampleRomaji": "takushī",
+   "exampleMeaning": "taxi",
+   "image": "car"
+  },
+  {
+   "id": "k-t-2",
+   "script": "katakana",
+   "group": "t",
+   "kana": "チ",
+   "romaji": "chi",
+   "example": "チーズ",
+   "exampleRomaji": "chīzu",
+   "exampleMeaning": "cheese"
+  },
+  {
+   "id": "k-t-3",
+   "script": "katakana",
+   "group": "t",
+   "kana": "ツ",
+   "romaji": "tsu",
+   "example": "ツアー",
+   "exampleRomaji": "tsuā",
+   "exampleMeaning": "tour",
+   "tip": "Compare with シ: the strokes of ツ come down from the top."
+  },
+  {
+   "id": "k-t-4",
+   "script": "katakana",
+   "group": "t",
+   "kana": "テ",
+   "romaji": "te",
+   "example": "テレビ",
+   "exampleRomaji": "terebi",
+   "exampleMeaning": "TV",
+   "image": "tv"
+  },
+  {
+   "id": "k-t-5",
+   "script": "katakana",
+   "group": "t",
+   "kana": "ト",
+   "romaji": "to",
+   "example": "トマト",
+   "exampleRomaji": "tomato",
+   "exampleMeaning": "tomato"
+  },
+  {
+   "id": "h-n-1",
+   "script": "hiragana",
+   "group": "n",
+   "kana": "な",
+   "romaji": "na",
+   "example": "なつ",
+   "exampleRomaji": "natsu",
+   "exampleMeaning": "summer"
+  },
+  {
+   "id": "h-n-2",
+   "script": "hiragana",
+   "group": "n",
+   "kana": "に",
+   "romaji": "ni",
+   "example": "にく",
+   "exampleRomaji": "niku",
+   "exampleMeaning": "meat"
+  },
+  {
+   "id": "h-n-3",
+   "script": "hiragana",
+   "group": "n",
+   "kana": "ぬ",
+   "romaji": "nu",
+   "example": "ぬいぐるみ",
+   "exampleRomaji": "nuigurumi",
+   "exampleMeaning": "soft toy",
+   "tip": "ぬ has a loop at the end; め does not."
+  },
+  {
+   "id": "h-n-4",
+   "script": "hiragana",
+   "group": "n",
+   "kana": "ね",
+   "romaji": "ne",
+   "example": "ねこ",
+   "exampleRomaji": "neko",
+   "exampleMeaning": "cat",
+   "tip": "ね ends in a loop; compare with れ and わ."
+  },
+  {
+   "id": "h-n-5",
+   "script": "hiragana",
+   "group": "n",
+   "kana": "の",
+   "romaji": "no",
+   "example": "のり",
+   "exampleRomaji": "nori",
+   "exampleMeaning": "seaweed"
+  },
+  {
+   "id": "k-n-1",
+   "script": "katakana",
+   "group": "n",
+   "kana": "ナ",
+   "romaji": "na",
+   "example": "ナイフ",
+   "exampleRomaji": "naifu",
+   "exampleMeaning": "knife"
+  },
+  {
+   "id": "k-n-2",
+   "script": "katakana",
+   "group": "n",
+   "kana": "ニ",
+   "romaji": "ni",
+   "example": "テニス",
+   "exampleRomaji": "tenisu",
+   "exampleMeaning": "tennis"
+  },
+  {
+   "id": "k-n-3",
+   "script": "katakana",
+   "group": "n",
+   "kana": "ヌ",
+   "romaji": "nu",
+   "example": "カヌー",
+   "exampleRomaji": "kanū",
+   "exampleMeaning": "canoe",
+   "tip": "Looks like ス, but ヌ has an extra short stroke."
+  },
+  {
+   "id": "k-n-4",
+   "script": "katakana",
+   "group": "n",
+   "kana": "ネ",
+   "romaji": "ne",
+   "example": "ネクタイ",
+   "exampleRomaji": "nekutai",
+   "exampleMeaning": "necktie"
+  },
+  {
+   "id": "k-n-5",
+   "script": "katakana",
+   "group": "n",
+   "kana": "ノ",
+   "romaji": "no",
+   "example": "ノート",
+   "exampleRomaji": "nōto",
+   "exampleMeaning": "notebook"
+  },
+  {
+   "id": "h-h-1",
+   "script": "hiragana",
+   "group": "h",
+   "kana": "は",
+   "romaji": "ha",
+   "example": "はな",
+   "exampleRomaji": "hana",
+   "exampleMeaning": "flower",
+   "tip": "As the topic particle, は is read wa."
+  },
+  {
+   "id": "h-h-2",
+   "script": "hiragana",
+   "group": "h",
+   "kana": "ひ",
+   "romaji": "hi",
+   "example": "ひと",
+   "exampleRomaji": "hito",
+   "exampleMeaning": "person"
+  },
+  {
+   "id": "h-h-3",
+   "script": "hiragana",
+   "group": "h",
+   "kana": "ふ",
+   "romaji": "fu",
+   "example": "ふね",
+   "exampleRomaji": "fune",
+   "exampleMeaning": "boat"
+  },
+  {
+   "id": "h-h-4",
+   "script": "hiragana",
+   "group": "h",
+   "kana": "へ",
+   "romaji": "he",
+   "example": "へや",
+   "exampleRomaji": "heya",
+   "exampleMeaning": "room",
+   "tip": "As the direction particle, へ is read e."
+  },
+  {
+   "id": "h-h-5",
+   "script": "hiragana",
+   "group": "h",
+   "kana": "ほ",
+   "romaji": "ho",
+   "example": "ほん",
+   "exampleRomaji": "hon",
+   "exampleMeaning": "book"
+  },
+  {
+   "id": "k-h-1",
+   "script": "katakana",
+   "group": "h",
+   "kana": "ハ",
+   "romaji": "ha",
+   "example": "ハンバーガー",
+   "exampleRomaji": "hanbāgā",
+   "exampleMeaning": "hamburger"
+  },
+  {
+   "id": "k-h-2",
+   "script": "katakana",
+   "group": "h",
+   "kana": "ヒ",
+   "romaji": "hi",
+   "example": "ヒーター",
+   "exampleRomaji": "hītā",
+   "exampleMeaning": "heater"
+  },
+  {
+   "id": "k-h-3",
+   "script": "katakana",
+   "group": "h",
+   "kana": "フ",
+   "romaji": "fu",
+   "example": "フォーク",
+   "exampleRomaji": "fōku",
+   "exampleMeaning": "fork"
+  },
+  {
+   "id": "k-h-4",
+   "script": "katakana",
+   "group": "h",
+   "kana": "ヘ",
+   "romaji": "he",
+   "example": "ヘリコプター",
+   "exampleRomaji": "herikoputā",
+   "exampleMeaning": "helicopter",
+   "tip": "ヘ looks almost the same in hiragana and katakana."
+  },
+  {
+   "id": "k-h-5",
+   "script": "katakana",
+   "group": "h",
+   "kana": "ホ",
+   "romaji": "ho",
+   "example": "ホテル",
+   "exampleRomaji": "hoteru",
+   "exampleMeaning": "hotel",
+   "image": "hotel"
+  },
+  {
+   "id": "h-m-1",
+   "script": "hiragana",
+   "group": "m",
+   "kana": "ま",
+   "romaji": "ma",
+   "example": "まど",
+   "exampleRomaji": "mado",
+   "exampleMeaning": "window"
+  },
+  {
+   "id": "h-m-2",
+   "script": "hiragana",
+   "group": "m",
+   "kana": "み",
+   "romaji": "mi",
+   "example": "みみ",
+   "exampleRomaji": "mimi",
+   "exampleMeaning": "ear"
+  },
+  {
+   "id": "h-m-3",
+   "script": "hiragana",
+   "group": "m",
+   "kana": "む",
+   "romaji": "mu",
+   "example": "むし",
+   "exampleRomaji": "mushi",
+   "exampleMeaning": "insect"
+  },
+  {
+   "id": "h-m-4",
+   "script": "hiragana",
+   "group": "m",
+   "kana": "め",
+   "romaji": "me",
+   "example": "めがね",
+   "exampleRomaji": "megane",
+   "exampleMeaning": "glasses",
+   "tip": "め has no loop; ぬ does."
+  },
+  {
+   "id": "h-m-5",
+   "script": "hiragana",
+   "group": "m",
+   "kana": "も",
+   "romaji": "mo",
+   "example": "もも",
+   "exampleRomaji": "momo",
+   "exampleMeaning": "peach"
+  },
+  {
+   "id": "k-m-1",
+   "script": "katakana",
+   "group": "m",
+   "kana": "マ",
+   "romaji": "ma",
+   "example": "マスク",
+   "exampleRomaji": "masuku",
+   "exampleMeaning": "face mask"
+  },
+  {
+   "id": "k-m-2",
+   "script": "katakana",
+   "group": "m",
+   "kana": "ミ",
+   "romaji": "mi",
+   "example": "ミルク",
+   "exampleRomaji": "miruku",
+   "exampleMeaning": "milk"
+  },
+  {
+   "id": "k-m-3",
+   "script": "katakana",
+   "group": "m",
+   "kana": "ム",
+   "romaji": "mu",
+   "example": "ゲーム",
+   "exampleRomaji": "gēmu",
+   "exampleMeaning": "game"
+  },
+  {
+   "id": "k-m-4",
+   "script": "katakana",
+   "group": "m",
+   "kana": "メ",
+   "romaji": "me",
+   "example": "メール",
+   "exampleRomaji": "mēru",
+   "exampleMeaning": "email"
+  },
+  {
+   "id": "k-m-5",
+   "script": "katakana",
+   "group": "m",
+   "kana": "モ",
+   "romaji": "mo",
+   "example": "メモ",
+   "exampleRomaji": "memo",
+   "exampleMeaning": "memo, note"
+  },
+  {
+   "id": "h-y-1",
+   "script": "hiragana",
+   "group": "y",
+   "kana": "や",
+   "romaji": "ya",
+   "example": "やま",
+   "exampleRomaji": "yama",
+   "exampleMeaning": "mountain",
+   "image": "mountain"
+  },
+  {
+   "id": "h-y-2",
+   "script": "hiragana",
+   "group": "y",
+   "kana": "ゆ",
+   "romaji": "yu",
+   "example": "ゆき",
+   "exampleRomaji": "yuki",
+   "exampleMeaning": "snow"
+  },
+  {
+   "id": "h-y-3",
+   "script": "hiragana",
+   "group": "y",
+   "kana": "よ",
+   "romaji": "yo",
+   "example": "よる",
+   "exampleRomaji": "yoru",
+   "exampleMeaning": "night"
+  },
+  {
+   "id": "k-y-1",
+   "script": "katakana",
+   "group": "y",
+   "kana": "ヤ",
+   "romaji": "ya",
+   "example": "タイヤ",
+   "exampleRomaji": "taiya",
+   "exampleMeaning": "tyre"
+  },
+  {
+   "id": "k-y-2",
+   "script": "katakana",
+   "group": "y",
+   "kana": "ユ",
+   "romaji": "yu",
+   "example": "ユニフォーム",
+   "exampleRomaji": "yunifōmu",
+   "exampleMeaning": "uniform"
+  },
+  {
+   "id": "k-y-3",
+   "script": "katakana",
+   "group": "y",
+   "kana": "ヨ",
+   "romaji": "yo",
+   "example": "ヨーグルト",
+   "exampleRomaji": "yōguruto",
+   "exampleMeaning": "yoghurt"
+  },
+  {
+   "id": "h-r-1",
+   "script": "hiragana",
+   "group": "r",
+   "kana": "ら",
+   "romaji": "ra",
+   "example": "らいねん",
+   "exampleRomaji": "rainen",
+   "exampleMeaning": "next year"
+  },
+  {
+   "id": "h-r-2",
+   "script": "hiragana",
+   "group": "r",
+   "kana": "り",
+   "romaji": "ri",
+   "example": "りんご",
+   "exampleRomaji": "ringo",
+   "exampleMeaning": "apple"
+  },
+  {
+   "id": "h-r-3",
+   "script": "hiragana",
+   "group": "r",
+   "kana": "る",
+   "romaji": "ru",
+   "example": "るす",
+   "exampleRomaji": "rusu",
+   "exampleMeaning": "not at home",
+   "tip": "る ends in a loop; ろ does not."
+  },
+  {
+   "id": "h-r-4",
+   "script": "hiragana",
+   "group": "r",
+   "kana": "れ",
+   "romaji": "re",
+   "example": "れきし",
+   "exampleRomaji": "rekishi",
+   "exampleMeaning": "history"
+  },
+  {
+   "id": "h-r-5",
+   "script": "hiragana",
+   "group": "r",
+   "kana": "ろ",
+   "romaji": "ro",
+   "example": "ろうそく",
+   "exampleRomaji": "rōsoku",
+   "exampleMeaning": "candle"
+  },
+  {
+   "id": "k-r-1",
+   "script": "katakana",
+   "group": "r",
+   "kana": "ラ",
+   "romaji": "ra",
+   "example": "ラジオ",
+   "exampleRomaji": "rajio",
+   "exampleMeaning": "radio"
+  },
+  {
+   "id": "k-r-2",
+   "script": "katakana",
+   "group": "r",
+   "kana": "リ",
+   "romaji": "ri",
+   "example": "リボン",
+   "exampleRomaji": "ribon",
+   "exampleMeaning": "ribbon"
+  },
+  {
+   "id": "k-r-3",
+   "script": "katakana",
+   "group": "r",
+   "kana": "ル",
+   "romaji": "ru",
+   "example": "ルール",
+   "exampleRomaji": "rūru",
+   "exampleMeaning": "rule"
+  },
+  {
+   "id": "k-r-4",
+   "script": "katakana",
+   "group": "r",
+   "kana": "レ",
+   "romaji": "re",
+   "example": "レモン",
+   "exampleRomaji": "remon",
+   "exampleMeaning": "lemon"
+  },
+  {
+   "id": "k-r-5",
+   "script": "katakana",
+   "group": "r",
+   "kana": "ロ",
+   "romaji": "ro",
+   "example": "ロボット",
+   "exampleRomaji": "robotto",
+   "exampleMeaning": "robot"
+  },
+  {
+   "id": "h-w-1",
+   "script": "hiragana",
+   "group": "w",
+   "kana": "わ",
+   "romaji": "wa",
+   "example": "わたし",
+   "exampleRomaji": "watashi",
+   "exampleMeaning": "I, me",
+   "tip": "わ ends in a curve; れ ends in a flick and ね in a loop."
+  },
+  {
+   "id": "h-w-2",
+   "script": "hiragana",
+   "group": "w",
+   "kana": "を",
+   "romaji": "o",
+   "example": "ほんをよむ",
+   "exampleRomaji": "hon o yomu",
+   "exampleMeaning": "read a book",
+   "tip": "Used only as the object particle. Some people say wo."
+  },
+  {
+   "id": "h-w-3",
+   "script": "hiragana",
+   "group": "w",
+   "kana": "ん",
+   "romaji": "n",
+   "example": "みかん",
+   "exampleRomaji": "mikan",
+   "exampleMeaning": "mandarin orange",
+   "tip": "ん never starts a word."
+  },
+  {
+   "id": "k-w-1",
+   "script": "katakana",
+   "group": "w",
+   "kana": "ワ",
+   "romaji": "wa",
+   "example": "ワイン",
+   "exampleRomaji": "wain",
+   "exampleMeaning": "wine"
+  },
+  {
+   "id": "k-w-2",
+   "script": "katakana",
+   "group": "w",
+   "kana": "ヲ",
+   "romaji": "o",
+   "tip": "Almost never used. Words are written with オ instead."
+  },
+  {
+   "id": "k-w-3",
+   "script": "katakana",
+   "group": "w",
+   "kana": "ン",
+   "romaji": "n",
+   "example": "パン",
+   "exampleRomaji": "pan",
+   "exampleMeaning": "bread",
+   "tip": "Compare with ソ: the long stroke of ン goes up from the bottom."
+  },
+  {
+   "id": "h-g-1",
+   "script": "hiragana",
+   "group": "g",
+   "kana": "が",
+   "romaji": "ga",
+   "example": "がっこう",
+   "exampleRomaji": "gakkō",
+   "exampleMeaning": "school",
+   "tip": "The two small marks (dakuten) turn k sounds into g sounds.",
+   "image": "school"
+  },
+  {
+   "id": "h-g-2",
+   "script": "hiragana",
+   "group": "g",
+   "kana": "ぎ",
+   "romaji": "gi",
+   "example": "ぎんこう",
+   "exampleRomaji": "ginkō",
+   "exampleMeaning": "bank"
+  },
+  {
+   "id": "h-g-3",
+   "script": "hiragana",
+   "group": "g",
+   "kana": "ぐ",
+   "romaji": "gu",
+   "example": "かぐ",
+   "exampleRomaji": "kagu",
+   "exampleMeaning": "furniture"
+  },
+  {
+   "id": "h-g-4",
+   "script": "hiragana",
+   "group": "g",
+   "kana": "げ",
+   "romaji": "ge",
+   "example": "げんき",
+   "exampleRomaji": "genki",
+   "exampleMeaning": "well, healthy"
+  },
+  {
+   "id": "h-g-5",
+   "script": "hiragana",
+   "group": "g",
+   "kana": "ご",
+   "romaji": "go",
+   "example": "ごはん",
+   "exampleRomaji": "gohan",
+   "exampleMeaning": "rice, a meal",
+   "image": "eat"
+  },
+  {
+   "id": "k-g-1",
+   "script": "katakana",
+   "group": "g",
+   "kana": "ガ",
+   "romaji": "ga",
+   "example": "ガム",
+   "exampleRomaji": "gamu",
+   "exampleMeaning": "chewing gum"
+  },
+  {
+   "id": "k-g-2",
+   "script": "katakana",
+   "group": "g",
+   "kana": "ギ",
+   "romaji": "gi",
+   "example": "ギター",
+   "exampleRomaji": "gitā",
+   "exampleMeaning": "guitar"
+  },
+  {
+   "id": "k-g-3",
+   "script": "katakana",
+   "group": "g",
+   "kana": "グ",
+   "romaji": "gu",
+   "example": "グラス",
+   "exampleRomaji": "gurasu",
+   "exampleMeaning": "glass"
+  },
+  {
+   "id": "k-g-4",
+   "script": "katakana",
+   "group": "g",
+   "kana": "ゲ",
+   "romaji": "ge",
+   "example": "ゲスト",
+   "exampleRomaji": "gesuto",
+   "exampleMeaning": "guest"
+  },
+  {
+   "id": "k-g-5",
+   "script": "katakana",
+   "group": "g",
+   "kana": "ゴ",
+   "romaji": "go",
+   "example": "ゴルフ",
+   "exampleRomaji": "gorufu",
+   "exampleMeaning": "golf"
+  },
+  {
+   "id": "h-z-1",
+   "script": "hiragana",
+   "group": "z",
+   "kana": "ざ",
+   "romaji": "za",
+   "example": "ざっし",
+   "exampleRomaji": "zasshi",
+   "exampleMeaning": "magazine"
+  },
+  {
+   "id": "h-z-2",
+   "script": "hiragana",
+   "group": "z",
+   "kana": "じ",
+   "romaji": "ji",
+   "example": "じかん",
+   "exampleRomaji": "jikan",
+   "exampleMeaning": "time",
+   "image": "clock"
+  },
+  {
+   "id": "h-z-3",
+   "script": "hiragana",
+   "group": "z",
+   "kana": "ず",
+   "romaji": "zu",
+   "example": "みず",
+   "exampleRomaji": "mizu",
+   "exampleMeaning": "water",
+   "image": "water"
+  },
+  {
+   "id": "h-z-4",
+   "script": "hiragana",
+   "group": "z",
+   "kana": "ぜ",
+   "romaji": "ze",
+   "example": "かぜ",
+   "exampleRomaji": "kaze",
+   "exampleMeaning": "wind; a cold"
+  },
+  {
+   "id": "h-z-5",
+   "script": "hiragana",
+   "group": "z",
+   "kana": "ぞ",
+   "romaji": "zo",
+   "example": "ぞう",
+   "exampleRomaji": "zō",
+   "exampleMeaning": "elephant"
+  },
+  {
+   "id": "k-z-1",
+   "script": "katakana",
+   "group": "z",
+   "kana": "ザ",
+   "romaji": "za",
+   "example": "ピザ",
+   "exampleRomaji": "piza",
+   "exampleMeaning": "pizza"
+  },
+  {
+   "id": "k-z-2",
+   "script": "katakana",
+   "group": "z",
+   "kana": "ジ",
+   "romaji": "ji",
+   "example": "ジム",
+   "exampleRomaji": "jimu",
+   "exampleMeaning": "gym"
+  },
+  {
+   "id": "k-z-3",
+   "script": "katakana",
+   "group": "z",
+   "kana": "ズ",
+   "romaji": "zu",
+   "example": "ズボン",
+   "exampleRomaji": "zubon",
+   "exampleMeaning": "trousers"
+  },
+  {
+   "id": "k-z-4",
+   "script": "katakana",
+   "group": "z",
+   "kana": "ゼ",
+   "romaji": "ze",
+   "example": "ゼロ",
+   "exampleRomaji": "zero",
+   "exampleMeaning": "zero"
+  },
+  {
+   "id": "k-z-5",
+   "script": "katakana",
+   "group": "z",
+   "kana": "ゾ",
+   "romaji": "zo",
+   "example": "ゾーン",
+   "exampleRomaji": "zōn",
+   "exampleMeaning": "zone"
+  },
+  {
+   "id": "h-d-1",
+   "script": "hiragana",
+   "group": "d",
+   "kana": "だ",
+   "romaji": "da",
+   "example": "だいがく",
+   "exampleRomaji": "daigaku",
+   "exampleMeaning": "university"
+  },
+  {
+   "id": "h-d-2",
+   "script": "hiragana",
+   "group": "d",
+   "kana": "ぢ",
+   "romaji": "ji",
+   "example": "はなぢ",
+   "exampleRomaji": "hanaji",
+   "exampleMeaning": "nosebleed",
+   "tip": "Rare. Sounds the same as じ."
+  },
+  {
+   "id": "h-d-3",
+   "script": "hiragana",
+   "group": "d",
+   "kana": "づ",
+   "romaji": "zu",
+   "example": "つづく",
+   "exampleRomaji": "tsuzuku",
+   "exampleMeaning": "to continue",
+   "tip": "Rare. Sounds the same as ず."
+  },
+  {
+   "id": "h-d-4",
+   "script": "hiragana",
+   "group": "d",
+   "kana": "で",
+   "romaji": "de",
+   "example": "でんわ",
+   "exampleRomaji": "denwa",
+   "exampleMeaning": "telephone"
+  },
+  {
+   "id": "h-d-5",
+   "script": "hiragana",
+   "group": "d",
+   "kana": "ど",
+   "romaji": "do",
+   "example": "どこ",
+   "exampleRomaji": "doko",
+   "exampleMeaning": "where"
+  },
+  {
+   "id": "k-d-1",
+   "script": "katakana",
+   "group": "d",
+   "kana": "ダ",
+   "romaji": "da",
+   "example": "ダンス",
+   "exampleRomaji": "dansu",
+   "exampleMeaning": "dance"
+  },
+  {
+   "id": "k-d-2",
+   "script": "katakana",
+   "group": "d",
+   "kana": "ヂ",
+   "romaji": "ji",
+   "tip": "Almost never used in katakana."
+  },
+  {
+   "id": "k-d-3",
+   "script": "katakana",
+   "group": "d",
+   "kana": "ヅ",
+   "romaji": "zu",
+   "tip": "Almost never used in katakana."
+  },
+  {
+   "id": "k-d-4",
+   "script": "katakana",
+   "group": "d",
+   "kana": "デ",
+   "romaji": "de",
+   "example": "デパート",
+   "exampleRomaji": "depāto",
+   "exampleMeaning": "department store"
+  },
+  {
+   "id": "k-d-5",
+   "script": "katakana",
+   "group": "d",
+   "kana": "ド",
+   "romaji": "do",
+   "example": "ドア",
+   "exampleRomaji": "doa",
+   "exampleMeaning": "door"
+  },
+  {
+   "id": "h-b-1",
+   "script": "hiragana",
+   "group": "b",
+   "kana": "ば",
+   "romaji": "ba",
+   "example": "ばら",
+   "exampleRomaji": "bara",
+   "exampleMeaning": "rose"
+  },
+  {
+   "id": "h-b-2",
+   "script": "hiragana",
+   "group": "b",
+   "kana": "び",
+   "romaji": "bi",
+   "example": "えび",
+   "exampleRomaji": "ebi",
+   "exampleMeaning": "prawn"
+  },
+  {
+   "id": "h-b-3",
+   "script": "hiragana",
+   "group": "b",
+   "kana": "ぶ",
+   "romaji": "bu",
+   "example": "ぶた",
+   "exampleRomaji": "buta",
+   "exampleMeaning": "pig"
+  },
+  {
+   "id": "h-b-4",
+   "script": "hiragana",
+   "group": "b",
+   "kana": "べ",
+   "romaji": "be",
+   "example": "べんとう",
+   "exampleRomaji": "bentō",
+   "exampleMeaning": "boxed lunch"
+  },
+  {
+   "id": "h-b-5",
+   "script": "hiragana",
+   "group": "b",
+   "kana": "ぼ",
+   "romaji": "bo",
+   "example": "ぼうし",
+   "exampleRomaji": "bōshi",
+   "exampleMeaning": "hat"
+  },
+  {
+   "id": "k-b-1",
+   "script": "katakana",
+   "group": "b",
+   "kana": "バ",
+   "romaji": "ba",
+   "example": "バス",
+   "exampleRomaji": "basu",
+   "exampleMeaning": "bus"
+  },
+  {
+   "id": "k-b-2",
+   "script": "katakana",
+   "group": "b",
+   "kana": "ビ",
+   "romaji": "bi",
+   "example": "ビル",
+   "exampleRomaji": "biru",
+   "exampleMeaning": "building"
+  },
+  {
+   "id": "k-b-3",
+   "script": "katakana",
+   "group": "b",
+   "kana": "ブ",
+   "romaji": "bu",
+   "example": "ブラシ",
+   "exampleRomaji": "burashi",
+   "exampleMeaning": "brush"
+  },
+  {
+   "id": "k-b-4",
+   "script": "katakana",
+   "group": "b",
+   "kana": "ベ",
+   "romaji": "be",
+   "example": "ベッド",
+   "exampleRomaji": "beddo",
+   "exampleMeaning": "bed"
+  },
+  {
+   "id": "k-b-5",
+   "script": "katakana",
+   "group": "b",
+   "kana": "ボ",
+   "romaji": "bo",
+   "example": "ボール",
+   "exampleRomaji": "bōru",
+   "exampleMeaning": "ball"
+  },
+  {
+   "id": "h-p-1",
+   "script": "hiragana",
+   "group": "p",
+   "kana": "ぱ",
+   "romaji": "pa",
+   "example": "かんぱい",
+   "exampleRomaji": "kanpai",
+   "exampleMeaning": "cheers",
+   "tip": "The small circle (handakuten) turns h sounds into p sounds."
+  },
+  {
+   "id": "h-p-2",
+   "script": "hiragana",
+   "group": "p",
+   "kana": "ぴ",
+   "romaji": "pi",
+   "example": "えんぴつ",
+   "exampleRomaji": "enpitsu",
+   "exampleMeaning": "pencil"
+  },
+  {
+   "id": "h-p-3",
+   "script": "hiragana",
+   "group": "p",
+   "kana": "ぷ",
+   "romaji": "pu",
+   "example": "てんぷら",
+   "exampleRomaji": "tenpura",
+   "exampleMeaning": "tempura"
+  },
+  {
+   "id": "h-p-4",
+   "script": "hiragana",
+   "group": "p",
+   "kana": "ぺ",
+   "romaji": "pe",
+   "example": "ぺらぺら",
+   "exampleRomaji": "perapera",
+   "exampleMeaning": "fluent"
+  },
+  {
+   "id": "h-p-5",
+   "script": "hiragana",
+   "group": "p",
+   "kana": "ぽ",
+   "romaji": "po",
+   "example": "さんぽ",
+   "exampleRomaji": "sanpo",
+   "exampleMeaning": "a walk"
+  },
+  {
+   "id": "k-p-1",
+   "script": "katakana",
+   "group": "p",
+   "kana": "パ",
+   "romaji": "pa",
+   "example": "パスポート",
+   "exampleRomaji": "pasupōto",
+   "exampleMeaning": "passport"
+  },
+  {
+   "id": "k-p-2",
+   "script": "katakana",
+   "group": "p",
+   "kana": "ピ",
+   "romaji": "pi",
+   "example": "ピアノ",
+   "exampleRomaji": "piano",
+   "exampleMeaning": "piano"
+  },
+  {
+   "id": "k-p-3",
+   "script": "katakana",
+   "group": "p",
+   "kana": "プ",
+   "romaji": "pu",
+   "example": "プール",
+   "exampleRomaji": "pūru",
+   "exampleMeaning": "swimming pool"
+  },
+  {
+   "id": "k-p-4",
+   "script": "katakana",
+   "group": "p",
+   "kana": "ペ",
+   "romaji": "pe",
+   "example": "ペン",
+   "exampleRomaji": "pen",
+   "exampleMeaning": "pen"
+  },
+  {
+   "id": "k-p-5",
+   "script": "katakana",
+   "group": "p",
+   "kana": "ポ",
+   "romaji": "po",
+   "example": "ポスト",
+   "exampleRomaji": "posuto",
+   "exampleMeaning": "postbox"
+  },
+  {
+   "id": "h-y1-1",
+   "script": "hiragana",
+   "group": "y1",
+   "kana": "きゃ",
+   "romaji": "kya",
+   "example": "きゃく",
+   "exampleRomaji": "kyaku",
+   "exampleMeaning": "guest",
+   "tip": "A small ゃ, ゅ or ょ joins with the kana before it to make one sound."
+  },
+  {
+   "id": "h-y1-2",
+   "script": "hiragana",
+   "group": "y1",
+   "kana": "きゅ",
+   "romaji": "kyu",
+   "example": "きゅうり",
+   "exampleRomaji": "kyūri",
+   "exampleMeaning": "cucumber"
+  },
+  {
+   "id": "h-y1-3",
+   "script": "hiragana",
+   "group": "y1",
+   "kana": "きょ",
+   "romaji": "kyo",
+   "example": "きょう",
+   "exampleRomaji": "kyō",
+   "exampleMeaning": "today",
+   "image": "calendar"
+  },
+  {
+   "id": "h-y1-4",
+   "script": "hiragana",
+   "group": "y1",
+   "kana": "しゃ",
+   "romaji": "sha",
+   "example": "しゃしん",
+   "exampleRomaji": "shashin",
+   "exampleMeaning": "photo"
+  },
+  {
+   "id": "h-y1-5",
+   "script": "hiragana",
+   "group": "y1",
+   "kana": "しゅ",
+   "romaji": "shu",
+   "example": "しゅくだい",
+   "exampleRomaji": "shukudai",
+   "exampleMeaning": "homework"
+  },
+  {
+   "id": "h-y1-6",
+   "script": "hiragana",
+   "group": "y1",
+   "kana": "しょ",
+   "romaji": "sho",
+   "example": "しょくどう",
+   "exampleRomaji": "shokudō",
+   "exampleMeaning": "cafeteria"
+  },
+  {
+   "id": "k-y1-1",
+   "script": "katakana",
+   "group": "y1",
+   "kana": "キャ",
+   "romaji": "kya",
+   "example": "キャンプ",
+   "exampleRomaji": "kyanpu",
+   "exampleMeaning": "camping",
+   "tip": "A small ャ, ュ or ョ joins with the kana before it to make one sound."
+  },
+  {
+   "id": "k-y1-2",
+   "script": "katakana",
+   "group": "y1",
+   "kana": "キュ",
+   "romaji": "kyu",
+   "example": "キューブ",
+   "exampleRomaji": "kyūbu",
+   "exampleMeaning": "cube"
+  },
+  {
+   "id": "k-y1-3",
+   "script": "katakana",
+   "group": "y1",
+   "kana": "キョ",
+   "romaji": "kyo",
+   "example": "キョロキョロ",
+   "exampleRomaji": "kyorokyoro",
+   "exampleMeaning": "looking around"
+  },
+  {
+   "id": "k-y1-4",
+   "script": "katakana",
+   "group": "y1",
+   "kana": "シャ",
+   "romaji": "sha",
+   "example": "シャツ",
+   "exampleRomaji": "shatsu",
+   "exampleMeaning": "shirt"
+  },
+  {
+   "id": "k-y1-5",
+   "script": "katakana",
+   "group": "y1",
+   "kana": "シュ",
+   "romaji": "shu",
+   "example": "シューズ",
+   "exampleRomaji": "shūzu",
+   "exampleMeaning": "shoes"
+  },
+  {
+   "id": "k-y1-6",
+   "script": "katakana",
+   "group": "y1",
+   "kana": "ショ",
+   "romaji": "sho",
+   "example": "ショッピング",
+   "exampleRomaji": "shoppingu",
+   "exampleMeaning": "shopping"
+  },
+  {
+   "id": "h-y2-1",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "ちゃ",
+   "romaji": "cha",
+   "example": "おちゃ",
+   "exampleRomaji": "ocha",
+   "exampleMeaning": "tea",
+   "image": "drink"
+  },
+  {
+   "id": "h-y2-2",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "ちゅ",
+   "romaji": "chu",
+   "example": "ちゅうい",
+   "exampleRomaji": "chūi",
+   "exampleMeaning": "caution"
+  },
+  {
+   "id": "h-y2-3",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "ちょ",
+   "romaji": "cho",
+   "example": "ちょっと",
+   "exampleRomaji": "chotto",
+   "exampleMeaning": "a little"
+  },
+  {
+   "id": "h-y2-4",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "にゃ",
+   "romaji": "nya",
+   "example": "こんにゃく",
+   "exampleRomaji": "konnyaku",
+   "exampleMeaning": "konjac"
+  },
+  {
+   "id": "h-y2-5",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "にゅ",
+   "romaji": "nyu",
+   "example": "ぎゅうにゅう",
+   "exampleRomaji": "gyūnyū",
+   "exampleMeaning": "milk"
+  },
+  {
+   "id": "h-y2-6",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "にょ",
+   "romaji": "nyo",
+   "example": "にょろにょろ",
+   "exampleRomaji": "nyoronyoro",
+   "exampleMeaning": "wriggling"
+  },
+  {
+   "id": "h-y2-7",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "ひゃ",
+   "romaji": "hya",
+   "example": "ひゃく",
+   "exampleRomaji": "hyaku",
+   "exampleMeaning": "hundred"
+  },
+  {
+   "id": "h-y2-8",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "ひゅ",
+   "romaji": "hyu",
+   "example": "ひゅうひゅう",
+   "exampleRomaji": "hyūhyū",
+   "exampleMeaning": "whistling (of wind)"
+  },
+  {
+   "id": "h-y2-9",
+   "script": "hiragana",
+   "group": "y2",
+   "kana": "ひょ",
+   "romaji": "hyo",
+   "example": "ひょうし",
+   "exampleRomaji": "hyōshi",
+   "exampleMeaning": "cover of a book"
+  },
+  {
+   "id": "k-y2-1",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "チャ",
+   "romaji": "cha",
+   "example": "チャンス",
+   "exampleRomaji": "chansu",
+   "exampleMeaning": "chance"
+  },
+  {
+   "id": "k-y2-2",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "チュ",
+   "romaji": "chu",
+   "example": "チューリップ",
+   "exampleRomaji": "chūrippu",
+   "exampleMeaning": "tulip"
+  },
+  {
+   "id": "k-y2-3",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "チョ",
+   "romaji": "cho",
+   "example": "チョコレート",
+   "exampleRomaji": "chokorēto",
+   "exampleMeaning": "chocolate"
+  },
+  {
+   "id": "k-y2-4",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "ニャ",
+   "romaji": "nya",
+   "example": "ニャー",
+   "exampleRomaji": "nyā",
+   "exampleMeaning": "meow"
+  },
+  {
+   "id": "k-y2-5",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "ニュ",
+   "romaji": "nyu",
+   "example": "ニュース",
+   "exampleRomaji": "nyūsu",
+   "exampleMeaning": "news"
+  },
+  {
+   "id": "k-y2-6",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "ニョ",
+   "romaji": "nyo"
+  },
+  {
+   "id": "k-y2-7",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "ヒャ",
+   "romaji": "hya"
+  },
+  {
+   "id": "k-y2-8",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "ヒュ",
+   "romaji": "hyu",
+   "example": "ヒューズ",
+   "exampleRomaji": "hyūzu",
+   "exampleMeaning": "fuse"
+  },
+  {
+   "id": "k-y2-9",
+   "script": "katakana",
+   "group": "y2",
+   "kana": "ヒョ",
+   "romaji": "hyo"
+  },
+  {
+   "id": "h-y3-1",
+   "script": "hiragana",
+   "group": "y3",
+   "kana": "みゃ",
+   "romaji": "mya",
+   "example": "みゃく",
+   "exampleRomaji": "myaku",
+   "exampleMeaning": "pulse"
+  },
+  {
+   "id": "h-y3-2",
+   "script": "hiragana",
+   "group": "y3",
+   "kana": "みゅ",
+   "romaji": "myu"
+  },
+  {
+   "id": "h-y3-3",
+   "script": "hiragana",
+   "group": "y3",
+   "kana": "みょ",
+   "romaji": "myo",
+   "example": "みょうじ",
+   "exampleRomaji": "myōji",
+   "exampleMeaning": "family name"
+  },
+  {
+   "id": "h-y3-4",
+   "script": "hiragana",
+   "group": "y3",
+   "kana": "りゃ",
+   "romaji": "rya",
+   "example": "りゃくご",
+   "exampleRomaji": "ryakugo",
+   "exampleMeaning": "abbreviation"
+  },
+  {
+   "id": "h-y3-5",
+   "script": "hiragana",
+   "group": "y3",
+   "kana": "りゅ",
+   "romaji": "ryu",
+   "example": "りゅう",
+   "exampleRomaji": "ryū",
+   "exampleMeaning": "dragon"
+  },
+  {
+   "id": "h-y3-6",
+   "script": "hiragana",
+   "group": "y3",
+   "kana": "りょ",
+   "romaji": "ryo",
+   "example": "りょこう",
+   "exampleRomaji": "ryokō",
+   "exampleMeaning": "travel",
+   "image": "suitcase"
+  },
+  {
+   "id": "k-y3-1",
+   "script": "katakana",
+   "group": "y3",
+   "kana": "ミャ",
+   "romaji": "mya",
+   "example": "ミャンマー",
+   "exampleRomaji": "myanmā",
+   "exampleMeaning": "Myanmar"
+  },
+  {
+   "id": "k-y3-2",
+   "script": "katakana",
+   "group": "y3",
+   "kana": "ミュ",
+   "romaji": "myu",
+   "example": "ミュージック",
+   "exampleRomaji": "myūjikku",
+   "exampleMeaning": "music"
+  },
+  {
+   "id": "k-y3-3",
+   "script": "katakana",
+   "group": "y3",
+   "kana": "ミョ",
+   "romaji": "myo"
+  },
+  {
+   "id": "k-y3-4",
+   "script": "katakana",
+   "group": "y3",
+   "kana": "リャ",
+   "romaji": "rya"
+  },
+  {
+   "id": "k-y3-5",
+   "script": "katakana",
+   "group": "y3",
+   "kana": "リュ",
+   "romaji": "ryu",
+   "example": "リュック",
+   "exampleRomaji": "ryukku",
+   "exampleMeaning": "backpack"
+  },
+  {
+   "id": "k-y3-6",
+   "script": "katakana",
+   "group": "y3",
+   "kana": "リョ",
+   "romaji": "ryo"
+  },
+  {
+   "id": "h-y4-1",
+   "script": "hiragana",
+   "group": "y4",
+   "kana": "ぎゃ",
+   "romaji": "gya",
+   "example": "ぎゃく",
+   "exampleRomaji": "gyaku",
+   "exampleMeaning": "opposite"
+  },
+  {
+   "id": "h-y4-2",
+   "script": "hiragana",
+   "group": "y4",
+   "kana": "ぎゅ",
+   "romaji": "gyu",
+   "example": "ぎゅうにく",
+   "exampleRomaji": "gyūniku",
+   "exampleMeaning": "beef"
+  },
+  {
+   "id": "h-y4-3",
+   "script": "hiragana",
+   "group": "y4",
+   "kana": "ぎょ",
+   "romaji": "gyo",
+   "example": "きんぎょ",
+   "exampleRomaji": "kingyo",
+   "exampleMeaning": "goldfish"
+  },
+  {
+   "id": "h-y4-4",
+   "script": "hiragana",
+   "group": "y4",
+   "kana": "じゃ",
+   "romaji": "ja",
+   "example": "じゃま",
+   "exampleRomaji": "jama",
+   "exampleMeaning": "in the way"
+  },
+  {
+   "id": "h-y4-5",
+   "script": "hiragana",
+   "group": "y4",
+   "kana": "じゅ",
+   "romaji": "ju",
+   "example": "じゅぎょう",
+   "exampleRomaji": "jugyō",
+   "exampleMeaning": "class, lesson"
+  },
+  {
+   "id": "h-y4-6",
+   "script": "hiragana",
+   "group": "y4",
+   "kana": "じょ",
+   "romaji": "jo",
+   "example": "じょうず",
+   "exampleRomaji": "jōzu",
+   "exampleMeaning": "skilful"
+  },
+  {
+   "id": "k-y4-1",
+   "script": "katakana",
+   "group": "y4",
+   "kana": "ギャ",
+   "romaji": "gya",
+   "example": "ギャラリー",
+   "exampleRomaji": "gyararī",
+   "exampleMeaning": "gallery"
+  },
+  {
+   "id": "k-y4-2",
+   "script": "katakana",
+   "group": "y4",
+   "kana": "ギュ",
+   "romaji": "gyu"
+  },
+  {
+   "id": "k-y4-3",
+   "script": "katakana",
+   "group": "y4",
+   "kana": "ギョ",
+   "romaji": "gyo"
+  },
+  {
+   "id": "k-y4-4",
+   "script": "katakana",
+   "group": "y4",
+   "kana": "ジャ",
+   "romaji": "ja",
+   "example": "ジャム",
+   "exampleRomaji": "jamu",
+   "exampleMeaning": "jam"
+  },
+  {
+   "id": "k-y4-5",
+   "script": "katakana",
+   "group": "y4",
+   "kana": "ジュ",
+   "romaji": "ju",
+   "example": "ジュース",
+   "exampleRomaji": "jūsu",
+   "exampleMeaning": "juice"
+  },
+  {
+   "id": "k-y4-6",
+   "script": "katakana",
+   "group": "y4",
+   "kana": "ジョ",
+   "romaji": "jo",
+   "example": "ジョギング",
+   "exampleRomaji": "jogingu",
+   "exampleMeaning": "jogging"
+  },
+  {
+   "id": "h-y5-1",
+   "script": "hiragana",
+   "group": "y5",
+   "kana": "びゃ",
+   "romaji": "bya",
+   "example": "さんびゃく",
+   "exampleRomaji": "sanbyaku",
+   "exampleMeaning": "three hundred"
+  },
+  {
+   "id": "h-y5-2",
+   "script": "hiragana",
+   "group": "y5",
+   "kana": "びゅ",
+   "romaji": "byu"
+  },
+  {
+   "id": "h-y5-3",
+   "script": "hiragana",
+   "group": "y5",
+   "kana": "びょ",
+   "romaji": "byo",
+   "example": "びょういん",
+   "exampleRomaji": "byōin",
+   "exampleMeaning": "hospital"
+  },
+  {
+   "id": "h-y5-4",
+   "script": "hiragana",
+   "group": "y5",
+   "kana": "ぴゃ",
+   "romaji": "pya",
+   "example": "はっぴゃく",
+   "exampleRomaji": "happyaku",
+   "exampleMeaning": "eight hundred"
+  },
+  {
+   "id": "h-y5-5",
+   "script": "hiragana",
+   "group": "y5",
+   "kana": "ぴゅ",
+   "romaji": "pyu"
+  },
+  {
+   "id": "h-y5-6",
+   "script": "hiragana",
+   "group": "y5",
+   "kana": "ぴょ",
+   "romaji": "pyo",
+   "example": "ぴょんぴょん",
+   "exampleRomaji": "pyonpyon",
+   "exampleMeaning": "hopping"
+  },
+  {
+   "id": "k-y5-1",
+   "script": "katakana",
+   "group": "y5",
+   "kana": "ビャ",
+   "romaji": "bya"
+  },
+  {
+   "id": "k-y5-2",
+   "script": "katakana",
+   "group": "y5",
+   "kana": "ビュ",
+   "romaji": "byu",
+   "example": "ビュッフェ",
+   "exampleRomaji": "byuffe",
+   "exampleMeaning": "buffet"
+  },
+  {
+   "id": "k-y5-3",
+   "script": "katakana",
+   "group": "y5",
+   "kana": "ビョ",
+   "romaji": "byo"
+  },
+  {
+   "id": "k-y5-4",
+   "script": "katakana",
+   "group": "y5",
+   "kana": "ピャ",
+   "romaji": "pya"
+  },
+  {
+   "id": "k-y5-5",
+   "script": "katakana",
+   "group": "y5",
+   "kana": "ピュ",
+   "romaji": "pyu",
+   "example": "ピューレ",
+   "exampleRomaji": "pyūre",
+   "exampleMeaning": "purée"
+  },
+  {
+   "id": "k-y5-6",
+   "script": "katakana",
+   "group": "y5",
+   "kana": "ピョ",
+   "romaji": "pyo"
+  }
+ ]
+}

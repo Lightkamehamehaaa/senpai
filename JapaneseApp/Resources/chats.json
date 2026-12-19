@@ -1,0 +1,808 @@
+{
+ "chats": [
+  {
+   "id": "ch-01",
+   "level": "N5",
+   "title": "Nice to meet you",
+   "japanese": "はじめまして",
+   "summary": "Introduce yourself to the deer.",
+   "turns": [
+    {
+     "deer": {
+      "jp": "はじめまして！ぼく、センパイ。きみの名前は？",
+      "kana": "はじめまして！ぼく、センパイ。きみのなまえは？",
+      "en": "Nice to meet you! I'm Senpai. What's your name?"
+     },
+     "replies": [
+      {
+       "jp": "はじめまして。アレックスです。",
+       "kana": "はじめまして。アレックスです。",
+       "en": "Nice to meet you. I'm Alex.",
+       "score": 2,
+       "why": "A friendly hello and your name. Perfect."
+      },
+      {
+       "jp": "アレックスは名前です。",
+       "kana": "アレックスはなまえです。",
+       "en": "Alex is a name.",
+       "score": 1,
+       "why": "Understood, but it sounds like a dictionary. Just say アレックスです."
+      },
+      {
+       "jp": "名前はどこですか？",
+       "kana": "なまえはどこですか？",
+       "en": "Where is the name?",
+       "score": 0,
+       "why": "どこ asks where something is. The deer asked for your name."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "アレックスね。どこから来たの？",
+      "kana": "アレックスね。どこからきたの？",
+      "en": "Alex, got it. Where are you from?"
+     },
+     "replies": [
+      {
+       "jp": "オーストラリアから来ました。",
+       "kana": "オーストラリアからきました。",
+       "en": "I'm from Australia.",
+       "score": 2,
+       "why": "から来ました is exactly how people say where they're from."
+      },
+      {
+       "jp": "オーストラリアに来ました。",
+       "kana": "オーストラリアにきました。",
+       "en": "I came to Australia.",
+       "score": 1,
+       "why": "に means you arrived there. To say where you're from, use から."
+      },
+      {
+       "jp": "オーストラリアが好きです。",
+       "kana": "オーストラリアがすきです。",
+       "en": "I like Australia.",
+       "score": 0,
+       "why": "Nice, but it doesn't answer where you're from."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "へえ、いいね！日本語、どうして勉強してるの？",
+      "kana": "へえ、いいね！にほんご、どうしてべんきょうしてるの？",
+      "en": "Oh, cool! Why are you studying Japanese?"
+     },
+     "replies": [
+      {
+       "jp": "アニメが好きだから！",
+       "kana": "アニメがすきだから！",
+       "en": "Because I love anime!",
+       "score": 2,
+       "why": "Short and natural. から gives the reason."
+      },
+      {
+       "jp": "アニメを勉強します。",
+       "kana": "アニメをべんきょうします。",
+       "en": "I study anime.",
+       "score": 1,
+       "why": "Understood, but it sounds like anime is your school subject."
+      },
+      {
+       "jp": "日本語はむずかしいです。",
+       "kana": "にほんごはむずかしいです。",
+       "en": "Japanese is hard.",
+       "score": 0,
+       "why": "True, maybe, but the deer asked why you study it."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "ぼくもアニメ大好き！これからよろしくね。",
+      "kana": "ぼくもアニメだいすき！これからよろしくね。",
+      "en": "I love anime too! Let's get along from now on."
+     },
+     "replies": [
+      {
+       "jp": "こちらこそ、よろしく！",
+       "kana": "こちらこそ、よろしく！",
+       "en": "Likewise, nice to have you!",
+       "score": 2,
+       "why": "こちらこそ means \"same here\", the natural answer to よろしく."
+      },
+      {
+       "jp": "ありがとうございました。",
+       "kana": "ありがとうございました。",
+       "en": "Thank you (for what you did).",
+       "score": 1,
+       "why": "Polite, but the past ました sounds like you're saying goodbye after a favour."
+      },
+      {
+       "jp": "いただきます。",
+       "kana": "いただきます。",
+       "en": "Let's eat.",
+       "score": 0,
+       "why": "That's what you say before a meal."
+      }
+     ]
+    }
+   ],
+   "ending": {
+    "jp": "よろしく、アレックス！また話そうね。",
+    "kana": "よろしく、アレックス！またはなそうね。",
+    "en": "Great to meet you, Alex! Let's talk again."
+   }
+  },
+  {
+   "id": "ch-02",
+   "level": "N5",
+   "title": "At the café",
+   "japanese": "カフェで",
+   "summary": "Order a drink from the deer barista.",
+   "turns": [
+    {
+     "deer": {
+      "jp": "いらっしゃいませ！ご注文は？",
+      "kana": "いらっしゃいませ！ごちゅうもんは？",
+      "en": "Welcome! What can I get you?"
+     },
+     "replies": [
+      {
+       "jp": "アイスコーヒーをください。",
+       "kana": "アイスコーヒーをください。",
+       "en": "An iced coffee, please.",
+       "score": 2,
+       "why": "ください is the everyday way to order."
+      },
+      {
+       "jp": "アイスコーヒーをあげます。",
+       "kana": "アイスコーヒーをあげます。",
+       "en": "I'll give you an iced coffee.",
+       "score": 0,
+       "why": "あげます means you give it. You want to receive it."
+      },
+      {
+       "jp": "アイスコーヒーが好きです。",
+       "kana": "アイスコーヒーがすきです。",
+       "en": "I like iced coffee.",
+       "score": 1,
+       "why": "The barista will probably get it, but it isn't an order yet."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "サイズはどうしますか？",
+      "kana": "サイズはどうしますか？",
+      "en": "What size would you like?"
+     },
+     "replies": [
+      {
+       "jp": "Mでお願いします。",
+       "kana": "Mでおねがいします。",
+       "en": "Medium, please.",
+       "score": 2,
+       "why": "〜でお願いします is a smooth way to choose."
+      },
+      {
+       "jp": "Mです。",
+       "kana": "Mです。",
+       "en": "It's medium.",
+       "score": 1,
+       "why": "Understood, just a little blunt. でお願いします sounds friendlier."
+      },
+      {
+       "jp": "大きいですね。",
+       "kana": "おおきいですね。",
+       "en": "It's big, isn't it?",
+       "score": 0,
+       "why": "That's a comment, not a choice of size."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "こちらでお召し上がりですか？",
+      "kana": "こちらでおめしあがりですか？",
+      "en": "Is that for here?"
+     },
+     "replies": [
+      {
+       "jp": "いえ、持ち帰りで。",
+       "kana": "いえ、もちかえりで。",
+       "en": "No, to take away.",
+       "score": 2,
+       "why": "持ち帰りで is exactly what people say at the counter."
+      },
+      {
+       "jp": "はい、食べます。",
+       "kana": "はい、たべます。",
+       "en": "Yes, I eat.",
+       "score": 1,
+       "why": "Close. For a drink at a café, はい、ここで is more natural."
+      },
+      {
+       "jp": "いいえ、飲みません。",
+       "kana": "いいえ、のみません。",
+       "en": "No, I don't drink it.",
+       "score": 0,
+       "why": "That says you won't drink it at all."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "四百五十円です。",
+      "kana": "よんひゃくごじゅうえんです。",
+      "en": "That's 450 yen."
+     },
+     "replies": [
+      {
+       "jp": "カードでいいですか？",
+       "kana": "カードでいいですか？",
+       "en": "Is card okay?",
+       "score": 2,
+       "why": "〜でいいですか asks if something is fine. Very natural."
+      },
+      {
+       "jp": "カードをください。",
+       "kana": "カードをください。",
+       "en": "Please give me a card.",
+       "score": 0,
+       "why": "That asks the barista for a card."
+      },
+      {
+       "jp": "カードがあります。",
+       "kana": "カードがあります。",
+       "en": "I have a card.",
+       "score": 1,
+       "why": "They'll understand, but asking カードでいいですか is smoother."
+      }
+     ]
+    }
+   ],
+   "ending": {
+    "jp": "ありがとうございます！少々お待ちください。",
+    "kana": "ありがとうございます！しょうしょうおまちください。",
+    "en": "Thank you! Just a moment, please."
+   }
+  },
+  {
+   "id": "ch-03",
+   "level": "N5",
+   "title": "Weekend plans",
+   "japanese": "週末の予定",
+   "summary": "Make plans with a friend for Saturday.",
+   "turns": [
+    {
+     "deer": {
+      "jp": "ねえ、週末ひま？",
+      "kana": "ねえ、しゅうまつひま？",
+      "en": "Hey, are you free this weekend?"
+     },
+     "replies": [
+      {
+       "jp": "うん、土曜日ならひまだよ。",
+       "kana": "うん、どようびならひまだよ。",
+       "en": "Yeah, I'm free on Saturday.",
+       "score": 2,
+       "why": "なら narrows it down: Saturday works. Very natural."
+      },
+      {
+       "jp": "はい、ひまでございます。",
+       "kana": "はい、ひまでございます。",
+       "en": "Yes, I am free (very formal).",
+       "score": 1,
+       "why": "Correct, but far too formal for a friend."
+      },
+      {
+       "jp": "週末は日曜日です。",
+       "kana": "しゅうまつはにちようびです。",
+       "en": "The weekend is Sunday.",
+       "score": 0,
+       "why": "That explains the calendar, not your plans."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "じゃあ、一緒に映画見に行かない？",
+      "kana": "じゃあ、いっしょにえいがみにいかない？",
+      "en": "Then want to go see a movie together?"
+     },
+     "replies": [
+      {
+       "jp": "いいね！何見る？",
+       "kana": "いいね！なにみる？",
+       "en": "Sounds good! What should we see?",
+       "score": 2,
+       "why": "いいね plus a question keeps the chat going."
+      },
+      {
+       "jp": "はい、行きません。",
+       "kana": "はい、いきません。",
+       "en": "Yes, I won't go.",
+       "score": 0,
+       "why": "行かない？ is an invitation. はい、行きません says no."
+      },
+      {
+       "jp": "映画は見ます。",
+       "kana": "えいがはみます。",
+       "en": "Movies, I watch.",
+       "score": 1,
+       "why": "Understood, but it doesn't accept the invitation."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "新しいアニメ映画、もう見た？",
+      "kana": "あたらしいアニメえいが、もうみた？",
+      "en": "Have you seen the new anime movie yet?"
+     },
+     "replies": [
+      {
+       "jp": "まだ！見たかったんだ。",
+       "kana": "まだ！みたかったんだ。",
+       "en": "Not yet! I've been wanting to see it.",
+       "score": 2,
+       "why": "まだ answers \"not yet\", and 見たかった shows you wanted to."
+      },
+      {
+       "jp": "いいえ、見ました。",
+       "kana": "いいえ、みました。",
+       "en": "No, I saw it.",
+       "score": 0,
+       "why": "いいえ says no, but 見ました says you did. Pick one."
+      },
+      {
+       "jp": "まだ見ません。",
+       "kana": "まだみません。",
+       "en": "I don't see it yet.",
+       "score": 1,
+       "why": "Close. \"Not yet\" is まだ見てない, or just まだ."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "じゃあ、土曜の二時に駅前で！",
+      "kana": "じゃあ、どようのにじにえきまえで！",
+      "en": "Then Saturday, two o'clock, in front of the station!"
+     },
+     "replies": [
+      {
+       "jp": "オッケー、楽しみ！",
+       "kana": "オッケー、たのしみ！",
+       "en": "Okay, can't wait!",
+       "score": 2,
+       "why": "楽しみ is the go-to way to say you're looking forward to it."
+      },
+      {
+       "jp": "二時は駅です。",
+       "kana": "にじはえきです。",
+       "en": "Two o'clock is the station.",
+       "score": 0,
+       "why": "That mixes up the time and the place."
+      },
+      {
+       "jp": "はい、分かりました。",
+       "kana": "はい、わかりました。",
+       "en": "Yes, understood.",
+       "score": 1,
+       "why": "Fine, but it sounds like talking to a boss, not a friend."
+      }
+     ]
+    }
+   ],
+   "ending": {
+    "jp": "じゃあ土曜日ね！遅れないでよ。",
+    "kana": "じゃあどようびね！おくれないでよ。",
+    "en": "See you Saturday! Don't be late."
+   }
+  },
+  {
+   "id": "ch-04",
+   "level": "N4",
+   "title": "Lost near the station",
+   "japanese": "駅で道を聞く",
+   "summary": "Ask the deer the way somewhere.",
+   "turns": [
+    {
+     "deer": {
+      "jp": "どうしたの？困ってるみたいだね。",
+      "kana": "どうしたの？こまってるみたいだね。",
+      "en": "What's up? You look a bit lost."
+     },
+     "replies": [
+      {
+       "jp": "すみません、図書館に行きたいんですが…。",
+       "kana": "すみません、としょかんにいきたいんですが…。",
+       "en": "Excuse me, I'm trying to get to the library...",
+       "score": 2,
+       "why": "〜たいんですが softly opens a request. Just right."
+      },
+      {
+       "jp": "図書館に行きなさい。",
+       "kana": "としょかんにいきなさい。",
+       "en": "Go to the library.",
+       "score": 0,
+       "why": "〜なさい is an order, like a parent to a child."
+      },
+      {
+       "jp": "図書館はありますか？",
+       "kana": "としょかんはありますか？",
+       "en": "Is there a library?",
+       "score": 1,
+       "why": "Understood, but it sounds like you're asking if one exists at all."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "図書館なら、この道をまっすぐ行って、二つ目の角を右だよ。",
+      "kana": "としょかんなら、このみちをまっすぐいって、ふたつめのかどをみぎだよ。",
+      "en": "The library? Go straight down this road and turn right at the second corner."
+     },
+     "replies": [
+      {
+       "jp": "二つ目の角を右ですね。",
+       "kana": "ふたつめのかどをみぎですね。",
+       "en": "Right at the second corner, got it.",
+       "score": 2,
+       "why": "Repeating with ね checks you heard it right. Very natural."
+      },
+      {
+       "jp": "二つ目の角を右に曲がりました。",
+       "kana": "ふたつめのかどをみぎにまがりました。",
+       "en": "I turned right at the second corner.",
+       "score": 1,
+       "why": "The past tense says you already did it."
+      },
+      {
+       "jp": "まっすぐは右ですか？",
+       "kana": "まっすぐはみぎですか？",
+       "en": "Is straight right?",
+       "score": 0,
+       "why": "That doesn't quite make sense."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "そうそう。歩いて五分ぐらいかな。",
+      "kana": "そうそう。あるいてごふんぐらいかな。",
+      "en": "That's it. It's about five minutes on foot, I think."
+     },
+     "replies": [
+      {
+       "jp": "思ったより近いですね。",
+       "kana": "おもったよりちかいですね。",
+       "en": "That's closer than I thought.",
+       "score": 2,
+       "why": "思ったより means \"than I thought\". A natural reaction."
+      },
+      {
+       "jp": "五分を歩きます。",
+       "kana": "ごふんをあるきます。",
+       "en": "I walk the five minutes.",
+       "score": 1,
+       "why": "を with time sounds odd here. 五分歩きます would be fine."
+      },
+      {
+       "jp": "五分前に着きました。",
+       "kana": "ごふんまえにつきました。",
+       "en": "I arrived five minutes ago.",
+       "score": 0,
+       "why": "You haven't gone yet."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "気をつけて行ってね！",
+      "kana": "きをつけていってね！",
+      "en": "Take care on the way!"
+     },
+     "replies": [
+      {
+       "jp": "助かりました！ありがとうございます。",
+       "kana": "たすかりました！ありがとうございます。",
+       "en": "That really helped! Thank you.",
+       "score": 2,
+       "why": "助かりました is a warm thank-you for help."
+      },
+      {
+       "jp": "すみませんでした。",
+       "kana": "すみませんでした。",
+       "en": "I'm sorry (for what I did).",
+       "score": 1,
+       "why": "People do say すみません as thanks, but すみませんでした sounds like an apology."
+      },
+      {
+       "jp": "いってきます。",
+       "kana": "いってきます。",
+       "en": "I'm off (said when leaving home).",
+       "score": 0,
+       "why": "That's what you say leaving your own home."
+      }
+     ]
+    }
+   ],
+   "ending": {
+    "jp": "どういたしまして！迷ったら、また聞いてね。",
+    "kana": "どういたしまして！まよったら、またきいてね。",
+    "en": "You're welcome! If you get lost, just ask again."
+   }
+  },
+  {
+   "id": "ch-05",
+   "level": "N4",
+   "title": "Catching up",
+   "japanese": "久しぶり！",
+   "summary": "Run into a friend you haven't seen in ages.",
+   "turns": [
+    {
+     "deer": {
+      "jp": "あれ？久しぶり！元気だった？",
+      "kana": "あれ？ひさしぶり！げんきだった？",
+      "en": "Oh! Long time no see! How have you been?"
+     },
+     "replies": [
+      {
+       "jp": "久しぶり！うん、元気だったよ。",
+       "kana": "ひさしぶり！うん、げんきだったよ。",
+       "en": "Long time no see! Yeah, I've been good.",
+       "score": 2,
+       "why": "Echoing 久しぶり back is exactly what friends do."
+      },
+      {
+       "jp": "はじめまして。",
+       "kana": "はじめまして。",
+       "en": "Nice to meet you.",
+       "score": 0,
+       "why": "That's for meeting someone for the first time."
+      },
+      {
+       "jp": "元気です。ありがとう。",
+       "kana": "げんきです。ありがとう。",
+       "en": "I'm fine, thank you.",
+       "score": 1,
+       "why": "Fine, but a bit textbook. 元気だったよ fits \"how have you been\"."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "最近、何してるの？",
+      "kana": "さいきん、なにしてるの？",
+      "en": "What have you been up to lately?"
+     },
+     "replies": [
+      {
+       "jp": "バイトばっかりしてる。",
+       "kana": "バイトばっかりしてる。",
+       "en": "Nothing but part-time work.",
+       "score": 2,
+       "why": "ばっかり is the casual \"nothing but\". Very natural."
+      },
+      {
+       "jp": "最近、バイトをしました。",
+       "kana": "さいきん、バイトをしました。",
+       "en": "Recently, I did part-time work.",
+       "score": 1,
+       "why": "The past tense sounds like it's over. してる fits \"lately\"."
+      },
+      {
+       "jp": "最近は月曜日です。",
+       "kana": "さいきんはげつようびです。",
+       "en": "Lately is Monday.",
+       "score": 0,
+       "why": "That doesn't answer the question."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "大変そう！ちゃんと休んでる？",
+      "kana": "たいへんそう！ちゃんとやすんでる？",
+      "en": "Sounds tough! Are you getting enough rest?"
+     },
+     "replies": [
+      {
+       "jp": "あんまり休めてないかも。",
+       "kana": "あんまりやすめてないかも。",
+       "en": "Not really, maybe.",
+       "score": 2,
+       "why": "休めてない (can't rest) plus かも softens it. Natural."
+      },
+      {
+       "jp": "休みは楽しかったです。",
+       "kana": "やすみはたのしかったです。",
+       "en": "The holiday was fun.",
+       "score": 1,
+       "why": "Understood, but the deer asked if you're resting now."
+      },
+      {
+       "jp": "休んでください。",
+       "kana": "やすんでください。",
+       "en": "Please rest.",
+       "score": 0,
+       "why": "That tells the deer to rest."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "今度ゆっくりご飯でも行こうよ。",
+      "kana": "こんどゆっくりごはんでもいこうよ。",
+      "en": "Let's grab dinner sometime and catch up properly."
+     },
+     "replies": [
+      {
+       "jp": "いいね、行こう行こう！連絡するね。",
+       "kana": "いいね、いこういこう！れんらくするね。",
+       "en": "Yes, let's! I'll message you.",
+       "score": 2,
+       "why": "Repeating 行こう shows you're keen, and 連絡するね makes it real."
+      },
+      {
+       "jp": "ご飯を食べました。",
+       "kana": "ごはんをたべました。",
+       "en": "I ate.",
+       "score": 0,
+       "why": "That says you already ate."
+      },
+      {
+       "jp": "はい、行きます。",
+       "kana": "はい、いきます。",
+       "en": "Yes, I will go.",
+       "score": 1,
+       "why": "Correct, just stiff for a friend."
+      }
+     ]
+    }
+   ],
+   "ending": {
+    "jp": "うん、連絡待ってるね！じゃあまたね。",
+    "kana": "うん、れんらくまってるね！じゃあまたね。",
+    "en": "Okay, I'll wait for your message! See you."
+   }
+  },
+  {
+   "id": "ch-06",
+   "level": "N3",
+   "title": "Change of plans",
+   "japanese": "予定変更",
+   "summary": "Your friend is running late. Sort out new plans.",
+   "turns": [
+    {
+     "deer": {
+      "jp": "ごめん！バイトが長引いちゃって、三十分ぐらい遅れそう。",
+      "kana": "ごめん！バイトがながびいちゃって、さんじゅっぷんぐらいおくれそう。",
+      "en": "Sorry! My shift ran long. I'll be about thirty minutes late."
+     },
+     "replies": [
+      {
+       "jp": "全然大丈夫！気をつけて来てね。",
+       "kana": "ぜんぜんだいじょうぶ！きをつけてきてね。",
+       "en": "Totally fine! Get here safely.",
+       "score": 2,
+       "why": "Reassuring, and 気をつけて来てね is a kind touch."
+      },
+      {
+       "jp": "遅れるのは当然です。",
+       "kana": "おくれるのはとうぜんです。",
+       "en": "Being late is only natural.",
+       "score": 0,
+       "why": "That sounds sarcastic, as if they always are."
+      },
+      {
+       "jp": "三十分を待ちます。",
+       "kana": "さんじゅっぷんをまちます。",
+       "en": "I will wait the thirty minutes.",
+       "score": 1,
+       "why": "Understood, but を with a length of time sounds off. 三十分待ってるね is natural."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "映画、次の回にしようか？",
+      "kana": "えいが、つぎのかいにしようか？",
+      "en": "Shall we go to the next screening instead?"
+     },
+     "replies": [
+      {
+       "jp": "そうだね。それまでカフェで時間つぶしてるよ。",
+       "kana": "そうだね。それまでカフェでじかんつぶしてるよ。",
+       "en": "Good idea. I'll kill time at a café till then.",
+       "score": 2,
+       "why": "時間をつぶす is the natural way to say \"kill time\"."
+      },
+      {
+       "jp": "次の回にしました。",
+       "kana": "つぎのかいにしました。",
+       "en": "I changed it to the next screening.",
+       "score": 1,
+       "why": "The past tense says it's already done. Fine if you've booked."
+      },
+      {
+       "jp": "映画を作ろうか。",
+       "kana": "えいがをつくろうか。",
+       "en": "Shall we make a movie?",
+       "score": 0,
+       "why": "作る means make. Fun, but not the plan."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "ほんとごめんね。チケット代、ぼくが出すよ。",
+      "kana": "ほんとごめんね。チケットだい、ぼくがだすよ。",
+      "en": "I'm really sorry. I'll pay for the tickets."
+     },
+     "replies": [
+      {
+       "jp": "えっ、いいの？じゃあ、お言葉に甘えて。",
+       "kana": "えっ、いいの？じゃあ、おことばにあまえて。",
+       "en": "Oh, really? Then I'll take you up on that.",
+       "score": 2,
+       "why": "お言葉に甘えて is the gracious way to accept an offer."
+      },
+      {
+       "jp": "チケットはいくらですか？",
+       "kana": "チケットはいくらですか？",
+       "en": "How much are the tickets?",
+       "score": 1,
+       "why": "Fine to ask, but it skips past their apology and offer."
+      },
+      {
+       "jp": "ぼくが出します。",
+       "kana": "ぼくがだします。",
+       "en": "I'll pay.",
+       "score": 0,
+       "why": "That repeats their line as if you're paying."
+      }
+     ]
+    },
+    {
+     "deer": {
+      "jp": "あと十分で着くから、ちょっと待ってて！",
+      "kana": "あとじゅっぷんでつくから、ちょっとまってて！",
+      "en": "I'll be there in ten minutes, hang on!"
+     },
+     "replies": [
+      {
+       "jp": "了解！あわてなくていいからね。",
+       "kana": "りょうかい！あわてなくていいからね。",
+       "en": "Got it! No need to rush.",
+       "score": 2,
+       "why": "了解 is a casual \"got it\", and the rest is kind."
+      },
+      {
+       "jp": "待たないでください。",
+       "kana": "またないでください。",
+       "en": "Please don't wait.",
+       "score": 0,
+       "why": "That tells them not to wait for you."
+      },
+      {
+       "jp": "承知いたしました。",
+       "kana": "しょうちいたしました。",
+       "en": "Certainly, understood (very formal).",
+       "score": 1,
+       "why": "Correct, but it's business language, not for a friend."
+      }
+     ]
+    }
+   ],
+   "ending": {
+    "jp": "ありがとう！着いたら連絡するね。",
+    "kana": "ありがとう！ついたられんらくするね。",
+    "en": "Thanks! I'll let you know when I get there."
+   }
+  }
+ ]
+}

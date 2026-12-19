@@ -1,0 +1,1760 @@
+{
+ "parts": [
+  {
+   "id": "r1",
+   "title": "Reading foundations",
+   "japanese": "読む力の土台",
+   "summary": "Short skills for reading Japanese text faster, from skimming to the writer's view"
+  },
+  {
+   "id": "r2",
+   "title": "Everyday texts",
+   "japanese": "身近な文章",
+   "summary": "Messages, letters, memos, instructions, opinions, explanations and essays"
+  },
+  {
+   "id": "r3",
+   "title": "Notices and charts",
+   "japanese": "お知らせ・広告・グラフ",
+   "summary": "Pick out what you need from notices, ads, leaflets and charts"
+  },
+  {
+   "id": "r4",
+   "title": "Exam practice",
+   "japanese": "実戦問題",
+   "summary": "The four N3 reading question types: short, mid-length, long and information search"
+  }
+ ],
+ "passages": [
+  {
+   "id": "rd-05",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Skim first",
+   "japanese": "まず全体をざっと読む",
+   "tip": "Before the details, ask what the text is about. Titles, the first sentence and repeated words give it away.",
+   "paragraphs": [
+    [
+     "最近、駅前に自転車を止める人が増えた。"
+    ],
+    [
+     "歩く人の邪魔になるし、お年寄りがぶつかってけがをしたこともある。"
+    ],
+    [
+     "市は来月から、駅前の自転車をすべて移動させることにした。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "これは何についての文章か。",
+     "options": [
+      "お年寄りの病気",
+      "新しい駅の建設",
+      "自転車の値段",
+      "駅前の自転車の問題"
+     ],
+     "answer": 3,
+     "explanation": "Every sentence is about bicycles parked in front of the station."
+    }
+   ]
+  },
+  {
+   "id": "rd-06",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Find the subject",
+   "japanese": "主語を見つける",
+   "tip": "Japanese often leaves out the subject. Look at who was mentioned last and at words like くれる and もらう, which show the direction of an action.",
+   "paragraphs": [
+    [
+     "昨日、田中さんに引っ越しを手伝ってもらった。"
+    ],
+    [
+     "重い荷物を運んでくれたので、とても助かった。"
+    ],
+    [
+     "お礼に夕食をごちそうした。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "夕食をごちそうしたのはだれか。",
+     "options": [
+      "この文を書いた人",
+      "田中さん",
+      "田中さんの家族",
+      "引っ越し会社の人"
+     ],
+     "answer": 0,
+     "explanation": "The writer received help (てもらった) and treated Tanaka to dinner as thanks."
+    }
+   ]
+  },
+  {
+   "id": "rd-07",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Break up long sentences",
+   "japanese": "長い文を区切って読む",
+   "tip": "In a long sentence, find the last verb first; it carries the main point. Everything before it describes or explains.",
+   "paragraphs": [
+    [
+     "駅から歩いて五分の所にある、去年できたばかりの小さなパン屋が、今、若い人たちの間で人気だ。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "この文で一番言いたいことは何か。",
+     "options": [
+      "店が小さい",
+      "パン屋が人気だ",
+      "去年できた",
+      "駅から五分だ"
+     ],
+     "answer": 1,
+     "explanation": "The main clause is パン屋が…人気だ. The rest describes the shop."
+    }
+   ]
+  },
+  {
+   "id": "rd-08",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Work out new words from context",
+   "japanese": "わからない言葉は前後から考える",
+   "tip": "When a word is new, use its kanji and the sentences around it. Often the next sentence explains it.",
+   "paragraphs": [
+    [
+     "駅前のコンビニは年中無休だ。"
+    ],
+    [
+     "お正月も夏休みも、一日も閉まることがない。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "「年中無休」の意味はどれか。",
+     "options": [
+      "夜だけ開いている",
+      "一年に一度休む",
+      "休みの日が多い",
+      "一年中、休みの日がない"
+     ],
+     "answer": 3,
+     "explanation": "The next sentence says it never closes, not even at New Year."
+    }
+   ]
+  },
+  {
+   "id": "rd-11",
+   "part": "r1",
+   "kind": "skill",
+   "title": "What これ and それ point to",
+   "japanese": "「これ」「それ」が指すもの",
+   "tip": "それ, この and そのこと usually point back to something just before. Check by putting the earlier words in their place.",
+   "paragraphs": [
+    [
+     "子どものころ、祖母にもらった時計を今も使っている。"
+    ],
+    [
+     "それは古くて重いが、私にとっては一番大切な物だ。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "「それ」は何を指しているか。",
+     "options": [
+      "一番大切な物",
+      "祖母",
+      "祖母にもらった時計",
+      "子どものころ"
+     ],
+     "answer": 2,
+     "explanation": "それ points back to the watch from the grandmother."
+    }
+   ]
+  },
+  {
+   "id": "rd-09",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Read ahead from linking words (1)",
+   "japanese": "つなぎの言葉から先を読む①",
+   "tip": "Connectors tell you what is coming: しかし brings the opposite, そのため a result, たとえば an example.",
+   "paragraphs": [
+    [
+     "このレストランは料理がおいしいと評判だ。"
+    ],
+    [
+     "しかし、（　　）。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "（　　）に入るものとして最も適当なものはどれか。",
+     "options": [
+      "いつも多くの客でにぎわっている",
+      "特に魚料理が人気だ",
+      "値段が高すぎて、なかなか行けない",
+      "私も何度も行ったことがある"
+     ],
+     "answer": 2,
+     "explanation": "しかし introduces something that goes against \"it is well known for good food\"."
+    }
+   ]
+  },
+  {
+   "id": "rd-10",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Read ahead from linking words (2)",
+   "japanese": "つなぎの言葉から先を読む②",
+   "tip": "Sentence endings give hints too. 〜はずだった or 〜つもりだった warns you that the plan did not happen.",
+   "paragraphs": [
+    [
+     "今年の夏休みは、家族で北海道へ行くつもりだった。"
+    ],
+    [
+     "ところが、出発の前の日に父が熱を出してしまった。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "このあと、どうなったと考えられるか。",
+     "options": [
+      "旅行に行けなかった",
+      "次の日も熱がなかった",
+      "予定どおり北海道へ行った",
+      "父が一人で旅行した"
+     ],
+     "answer": 0,
+     "explanation": "つもりだった and ところが show the trip did not go as planned."
+    }
+   ]
+  },
+  {
+   "id": "rd-12",
+   "part": "r1",
+   "kind": "skill",
+   "title": "What each paragraph does",
+   "japanese": "段落の役割を見る",
+   "tip": "Many texts go: topic, reasons or examples, then the writer's conclusion, often after つまり or だから.",
+   "paragraphs": [
+    [
+     "朝ご飯を食べない人が増えている。"
+    ],
+    [
+     "時間がない、食欲がないなど、理由はいろいろある。"
+    ],
+    [
+     "しかし、朝ご飯を食べると頭がよく働く。"
+    ],
+    [
+     "だから、少しでも何か食べたほうがいい。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "筆者が一番言いたいことはどれか。",
+     "options": [
+      "朝ご飯を食べない人が増えている",
+      "朝ご飯は少しでも食べたほうがいい",
+      "朝は時間がない",
+      "朝は食欲がない"
+     ],
+     "answer": 1,
+     "explanation": "だから introduces the conclusion in the last sentence."
+    }
+   ]
+  },
+  {
+   "id": "rd-13",
+   "part": "r1",
+   "kind": "skill",
+   "title": "What the writer really thinks",
+   "japanese": "書き手の本音を探す",
+   "tip": "Look for words of feeling (うれしい, 残念だ), and for endings such as 〜てしまった (regret) or 〜てほしい (a wish).",
+   "paragraphs": [
+    [
+     "駅で財布を落としてしまった。"
+    ],
+    [
+     "もう見つからないと思っていたら、次の日、駅から連絡があった。"
+    ],
+    [
+     "知らない人が届けてくれたそうだ。"
+    ],
+    [
+     "世の中には親切な人がいるものだ。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "筆者は今、どんな気持ちか。",
+     "options": [
+      "駅の人に怒っている",
+      "財布をなくして悲しい",
+      "また落とさないか心配だ",
+      "届けてくれた人に感謝している"
+     ],
+     "answer": 3,
+     "explanation": "親切な人がいるものだ shows the writer is moved by the stranger's kindness."
+    }
+   ]
+  },
+  {
+   "id": "rd-01",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Polite and plain styles",
+   "japanese": "です・ます体とだ・である体",
+   "tip": "Written Japanese often uses the plain style, and essays and reports use である instead of です. The meaning is the same; only the tone changes.",
+   "paragraphs": [
+    [
+     "日本では、電車の中で電話をかけないのがマナーである。"
+    ],
+    [
+     "しかし、メールを読んだり送ったりする人は多い。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "「マナーである」と同じ意味のものはどれか。",
+     "options": [
+      "マナーだった",
+      "マナーかもしれない",
+      "マナーではない",
+      "マナーです"
+     ],
+     "answer": 3,
+     "explanation": "である is the written form of だ / です. It does not change the meaning."
+    }
+   ]
+  },
+  {
+   "id": "rd-02",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Formal words and everyday words",
+   "japanese": "かたい言葉とやわらかい言葉",
+   "tip": "Written texts prefer kango, words built from two kanji such as 帰宅 (= 家に帰る) or 開始 (= 始める). If you know the everyday verb, you can often guess the kango.",
+   "paragraphs": [
+    [
+     "父は毎晩七時ごろ帰宅する。"
+    ],
+    [
+     "夕食は家族そろって食べることにしている。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "「帰宅する」の意味に最も近いものはどれか。",
+     "options": [
+      "会社に行く",
+      "家を出る",
+      "家に帰る",
+      "仕事を始める"
+     ],
+     "answer": 2,
+     "explanation": "帰 is \"return\" and 宅 is \"home\", so 帰宅する means 家に帰る."
+    }
+   ]
+  },
+  {
+   "id": "rd-03",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Phrases like について and によって",
+   "japanese": "「〜について」「〜によって」などの表現",
+   "tip": "Phrases such as について, によって, に対して and として do the job of a particle. Read them as one unit.",
+   "paragraphs": [
+    [
+     "この町の祭りについて調べた。"
+    ],
+    [
+     "祭りの日は、年によって少しずつ違うそうだ。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "「年によって少しずつ違う」とはどういう意味か。",
+     "options": [
+      "一年に一度だけある",
+      "年をとると変わる",
+      "年ごとに日が変わる",
+      "毎年同じ日だ"
+     ],
+     "answer": 2,
+     "explanation": "によって here means \"depending on\". The date changes from year to year."
+    }
+   ]
+  },
+  {
+   "id": "rd-04",
+   "part": "r1",
+   "kind": "skill",
+   "title": "Sentences with several patterns",
+   "japanese": "文型がいくつも入った文",
+   "tip": "Long verb endings are often two or three patterns joined together. Take them apart from the verb outwards: 休ませて + もらえない + でしょうか.",
+   "paragraphs": [
+    [
+     "来週の金曜日、病院に行くので、仕事を休ませてもらえないでしょうか。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "この人は何をしたいのか。",
+     "options": [
+      "金曜日に仕事をしたい",
+      "だれかを休ませたい",
+      "仕事を休みたい",
+      "病院で働きたい"
+     ],
+     "answer": 2,
+     "explanation": "休ませてもらえないでしょうか is a polite way to ask \"could you let me take the day off\"."
+    }
+   ]
+  },
+  {
+   "id": "rd-14",
+   "part": "r2",
+   "kind": "text",
+   "title": "Message to a friend",
+   "japanese": "友だちへのメール",
+   "tip": "In a private email, the request or news usually comes after a short greeting. Look for 〜てくれない？ or 〜ことになった.",
+   "paragraphs": [
+    [
+     "件名：土曜日のこと"
+    ],
+    [
+     "さきちゃん"
+    ],
+    [
+     "元気？"
+    ],
+    [
+     "土曜日のピクニック、楽しみにしてるね。"
+    ],
+    [
+     "実は、天気予報によると土曜日は雨らしいんだ。"
+    ],
+    [
+     "それで、日曜日に変えられないかなと思って。"
+    ],
+    [
+     "場所は同じ公園で、時間も十一時のままでいいと思う。"
+    ],
+    [
+     "さきちゃんの都合はどう？"
+    ],
+    [
+     "だめだったら、来週にしよう。"
+    ],
+    [
+     "返事、待ってるね。"
+    ],
+    [
+     "まい"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "まいさんがこのメールで一番伝えたいことは何か。",
+     "options": [
+      "ピクニックをやめたい",
+      "ピクニックの時間を変えたい",
+      "ピクニックを日曜日にしたい",
+      "ピクニックの場所を変えたい"
+     ],
+     "answer": 2,
+     "explanation": "Because of the rain forecast, Mai asks to move the picnic to Sunday; place and time stay the same."
+    },
+    {
+     "prompt": "さきさんが日曜日に行けない場合はどうするか。",
+     "options": [
+      "土曜日に行く",
+      "場所を変える",
+      "来週にする",
+      "まいさん一人で行く"
+     ],
+     "answer": 2,
+     "explanation": "だめだったら、来週にしよう."
+    }
+   ]
+  },
+  {
+   "id": "rd-16",
+   "part": "r2",
+   "kind": "text",
+   "title": "Note left for a colleague",
+   "japanese": "伝言メモ",
+   "tip": "A memo is short and leaves out words. Find who it is for, what to do, and by when.",
+   "paragraphs": [
+    [
+     "伊藤さんへ"
+    ],
+    [
+     "三時ごろ、北山商事の西田さんから電話がありました。"
+    ],
+    [
+     "明日の打ち合わせの時間を、十時から一時に変更してほしいそうです。"
+    ],
+    [
+     "場所は変わりません。"
+    ],
+    [
+     "都合が悪い場合は、今日の五時までに西田さんに連絡してください。"
+    ],
+    [
+     "電話番号は伊藤さんの名刺にあるそうです。"
+    ],
+    [
+     "中村　二時五十分→三時十分"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "伊藤さんは、明日一時の打ち合わせに行ける場合、どうするか。",
+     "options": [
+      "中村さんに伝える",
+      "何もしなくていい",
+      "場所を確認する",
+      "五時までに西田さんに電話する"
+     ],
+     "answer": 1,
+     "explanation": "Only if the new time does not suit (都合が悪い場合) does Ito need to call."
+    },
+    {
+     "prompt": "変わったことは何か。",
+     "options": [
+      "打ち合わせの日",
+      "打ち合わせの場所",
+      "打ち合わせの時間",
+      "西田さんの電話番号"
+     ],
+     "answer": 2,
+     "explanation": "The time moves from 10 to 1; the place stays the same."
+    }
+   ]
+  },
+  {
+   "id": "rd-17",
+   "part": "r2",
+   "kind": "text",
+   "title": "How to use a machine",
+   "japanese": "機械の使い方",
+   "tip": "Instructions list steps. Watch for 〜てから (after), 〜前に (before) and 〜ないでください (don't).",
+   "paragraphs": [
+    [
+     "コーヒーメーカーの使い方"
+    ],
+    [
+     "一、水を入れる前に、必ず電源を切ってください。"
+    ],
+    [
+     "二、水は線の所まで入れてください。"
+    ],
+    [
+     "線より多く入れないでください。"
+    ],
+    [
+     "三、コーヒーの粉を入れてから、ふたを閉めてください。"
+    ],
+    [
+     "四、スタートボタンを押すと、五分ぐらいでできます。"
+    ],
+    [
+     "使ったあとは、中が冷めてから洗ってください。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "水を入れる前にしなければならないことは何か。",
+     "options": [
+      "電源を切る",
+      "スタートボタンを押す",
+      "粉を入れる",
+      "ふたを閉める"
+     ],
+     "answer": 0,
+     "explanation": "Step 1: 水を入れる前に、必ず電源を切ってください."
+    },
+    {
+     "prompt": "してはいけないことはどれか。",
+     "options": [
+      "線より多く水を入れる",
+      "粉を入れてからふたを閉める",
+      "冷めてから洗う",
+      "五分待つ"
+     ],
+     "answer": 0,
+     "explanation": "線より多く入れないでください."
+    }
+   ]
+  },
+  {
+   "id": "rd-15",
+   "part": "r2",
+   "kind": "text",
+   "title": "Thank-you letter",
+   "japanese": "お礼の手紙",
+   "tip": "Japanese letters open with a season greeting and end with wishes for the reader's health. The main message sits in the middle.",
+   "paragraphs": [
+    [
+     "山本先生"
+    ],
+    [
+     "桜の花が咲き始めましたが、お元気でいらっしゃいますか。"
+    ],
+    [
+     "先日は、お忙しい中、私の発表を見に来てくださって、ありがとうございました。"
+    ],
+    [
+     "先生に「声がよく聞こえた」と言っていただいて、とてもうれしかったです。"
+    ],
+    [
+     "実は、この春から、大阪の会社で働くことになりました。"
+    ],
+    [
+     "新しい生活は不安もありますが、先生に教えていただいたことを忘れずに、頑張りたいと思います。"
+    ],
+    [
+     "大阪に来られることがあれば、ぜひご連絡ください。"
+    ],
+    [
+     "まだ寒い日もありますので、どうぞお体に気をつけてください。"
+    ],
+    [
+     "三月二十日　林りか"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "林さんがこの手紙を書いた一番の目的は何か。",
+     "options": [
+      "発表に来てほしいと頼むため",
+      "お礼と近況を伝えるため",
+      "大阪の会社を紹介してもらうため",
+      "先生の体を心配しているため"
+     ],
+     "answer": 1,
+     "explanation": "She thanks the teacher for coming and reports her new job."
+    },
+    {
+     "prompt": "林さんについて正しいものはどれか。",
+     "options": [
+      "春から大阪で働く",
+      "先生と大阪で会う約束をした",
+      "新しい生活が楽しみなだけだ",
+      "大阪で発表をする"
+     ],
+     "answer": 0,
+     "explanation": "この春から、大阪の会社で働くことになりました. She also says she feels some 不安."
+    }
+   ]
+  },
+  {
+   "id": "rd-19",
+   "part": "r2",
+   "kind": "text",
+   "title": "Explaining a custom",
+   "japanese": "習慣の説明",
+   "tip": "An explanatory text answers a question: what, why or how. Find the question first, then the answer.",
+   "paragraphs": [
+    [
+     "日本の多くの家では、玄関で靴を脱ぐ。"
+    ],
+    [
+     "なぜだろうか。"
+    ],
+    [
+     "理由の一つは、昔から床の上に座ったり寝たりする生活をしてきたことだ。"
+    ],
+    [
+     "床が汚れると困るので、外で履いた靴は家の中に入れないのである。"
+    ],
+    [
+     "また、日本は雨が多く、道がぬれていることが多かったことも関係があると言われている。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "この文章は何について説明しているか。",
+     "options": [
+      "日本の玄関の形",
+      "日本の雨の多さ",
+      "日本の靴の歴史",
+      "日本の家で靴を脱ぐ理由"
+     ],
+     "answer": 3,
+     "explanation": "The text asks なぜだろうか about taking shoes off and answers it."
+    },
+    {
+     "prompt": "理由として正しくないものはどれか。",
+     "options": [
+      "雨で道がぬれていることが多かったから",
+      "床に座る生活をしてきたから",
+      "床が汚れると困るから",
+      "靴が高かったから"
+     ],
+     "answer": 3,
+     "explanation": "The price of shoes is never mentioned."
+    }
+   ]
+  },
+  {
+   "id": "rd-18",
+   "part": "r2",
+   "kind": "text",
+   "title": "Someone's opinion",
+   "japanese": "ある人の意見",
+   "tip": "In an opinion piece, the writer often gives the other side first, then their own view after しかし or 私は〜と思う.",
+   "paragraphs": [
+    [
+     "最近、小学生にスマートフォンを持たせる親が増えている。"
+    ],
+    [
+     "子どもがどこにいるかすぐ分かるので安心だ、という意見が多い。"
+    ],
+    [
+     "たしかに、それは便利だろう。"
+    ],
+    [
+     "しかし私は、小学生にはまだ早いと思う。"
+    ],
+    [
+     "子どもは画面ばかり見て、外で遊ぶ時間や家族と話す時間が減ってしまうからだ。"
+    ],
+    [
+     "連絡のためなら、電話だけができる簡単な携帯電話で十分ではないだろうか。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "筆者の意見に合うものはどれか。",
+     "options": [
+      "親はスマートフォンを使わないほうがいい",
+      "小学生にスマートフォンはまだ早い",
+      "子どもに携帯電話は必要ない",
+      "小学生にもスマートフォンは必要だ"
+     ],
+     "answer": 1,
+     "explanation": "しかし私は、小学生にはまだ早いと思う. The writer accepts a simple phone for contact."
+    },
+    {
+     "prompt": "筆者がそう考える理由は何か。",
+     "options": [
+      "電話ができないから",
+      "スマートフォンは高いから",
+      "外で遊んだり家族と話したりする時間が減るから",
+      "子どもがどこにいるか分からないから"
+     ],
+     "answer": 2,
+     "explanation": "The reason follows in the からだ sentence."
+    }
+   ]
+  },
+  {
+   "id": "rd-20",
+   "part": "r2",
+   "kind": "text",
+   "title": "A short essay",
+   "japanese": "短いエッセイ",
+   "tip": "An essay tells a small personal story and ends with what the writer felt or learned. The last lines matter most.",
+   "paragraphs": [
+    [
+     "先月、駅の近くの小さな本屋が閉店した。"
+    ],
+    [
+     "子どものころから通っていた店だ。"
+    ],
+    [
+     "店のおじさんは、私が探している本をいつもすぐ見つけてくれた。"
+    ],
+    [
+     "最近はインターネットで本を買うことが多く、私もしばらく行っていなかった。"
+    ],
+    [
+     "閉店の知らせを見て、急に寂しくなった。"
+    ],
+    [
+     "便利になることは、何かを失うことでもあるのかもしれない。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "筆者が寂しくなったのはなぜか。",
+     "options": [
+      "インターネットで本が買えなかったから",
+      "探している本が見つからなかったから",
+      "おじさんに会えなかったから",
+      "昔から通っていた本屋が閉店したから"
+     ],
+     "answer": 3,
+     "explanation": "閉店の知らせを見て、急に寂しくなった."
+    },
+    {
+     "prompt": "筆者が最後に感じたことに近いものはどれか。",
+     "options": [
+      "店のおじさんに会いたい",
+      "便利になると、なくなる物もある",
+      "インターネットはよくない",
+      "本は店で買うべきだ"
+     ],
+     "answer": 1,
+     "explanation": "便利になることは、何かを失うことでもある."
+    }
+   ]
+  },
+  {
+   "id": "rd-21",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Shop flyer",
+   "japanese": "お店のチラシ",
+   "tip": "Ads put the product name and price in large type. The conditions (until when, for whom) are in small print.",
+   "paragraphs": [
+    [
+     "軽くて丈夫！",
+     "　毎日使える折りたたみ傘"
+    ],
+    [
+     "重さはたったの百八十グラム"
+    ],
+    [
+     "いつものかばんにすっぽり入ります"
+    ],
+    [
+     "色は五色（黒・白・紺・赤・緑）"
+    ],
+    [
+     "通常価格　二千五百円"
+    ],
+    [
+     "オープン記念　今月末まで　二千円"
+    ],
+    [
+     "※お一人様二本まで"
+    ],
+    [
+     "※赤は品切れの場合があります"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "今月末までにこの傘を二本買うと、いくらになるか。",
+     "options": [
+      "二千円",
+      "四千五百円",
+      "五千円",
+      "四千円"
+     ],
+     "answer": 3,
+     "explanation": "The sale price is 2,000 yen each until the end of the month, and you may buy up to two."
+    },
+    {
+     "prompt": "この広告から分かることはどれか。",
+     "options": [
+      "赤い傘は買えないかもしれない",
+      "黒は品切れだ",
+      "一人何本でも買える",
+      "来月も二千円で買える"
+     ],
+     "answer": 0,
+     "explanation": "赤は品切れの場合があります."
+    }
+   ]
+  },
+  {
+   "id": "rd-23",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Pool leaflet",
+   "japanese": "市民プールの案内",
+   "tip": "A pamphlet has sections. Go straight to the section the question asks about instead of reading everything.",
+   "paragraphs": [
+    [
+     "みどり市民プール"
+    ],
+    [
+     "営業時間　九時〜二十時（入場は十九時半まで）"
+    ],
+    [
+     "休館日　毎週月曜日（月曜日が祝日の場合は次の日）"
+    ],
+    [
+     "料金　大人　四百円　中学生以下　二百円　六十五歳以上　二百円"
+    ],
+    [
+     "※小学三年生以下の子どもは、大人と一緒に入ってください。"
+    ],
+    [
+     "※水泳帽を必ずかぶってください。"
+    ],
+    [
+     "受付で百円で売っています。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "今度の月曜日は祝日だ。プールが休みなのはいつか。",
+     "options": [
+      "日曜日",
+      "水曜日",
+      "火曜日",
+      "月曜日"
+     ],
+     "answer": 2,
+     "explanation": "When Monday is a holiday, the pool closes the next day."
+    },
+    {
+     "prompt": "四十歳の母と小学二年生の子どもが入る。料金はいくらか。",
+     "options": [
+      "二百円",
+      "六百円",
+      "八百円",
+      "四百円"
+     ],
+     "answer": 1,
+     "explanation": "Adult 400 + child 200 = 600 yen. The child must come with an adult, which she does."
+    }
+   ]
+  },
+  {
+   "id": "rd-26",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Medicine label",
+   "japanese": "薬の説明",
+   "tip": "Medicine labels use 食後 (after meals), 食前 (before meals) and 〜回 (times a day). Check amounts for adults and children.",
+   "paragraphs": [
+    [
+     "かぜ薬"
+    ],
+    [
+     "一日三回、食後に飲んでください。"
+    ],
+    [
+     "大人（十五歳以上）　一回二錠"
+    ],
+    [
+     "子ども（七歳〜十四歳）　一回一錠"
+    ],
+    [
+     "六歳以下の子どもは飲まないでください。"
+    ],
+    [
+     "飲んだあとは眠くなることがありますので、車の運転はしないでください。"
+    ],
+    [
+     "四時間以上あけて飲んでください。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "十歳の子どもは一日に何錠飲むか。",
+     "options": [
+      "一錠",
+      "二錠",
+      "六錠",
+      "三錠"
+     ],
+     "answer": 3,
+     "explanation": "One tablet a time, three times a day."
+    },
+    {
+     "prompt": "この薬について正しいものはどれか。",
+     "options": [
+      "五歳の子どもも飲める",
+      "飲んだあとは運転しない",
+      "食事の前に飲む",
+      "二時間ごとに飲む"
+     ],
+     "answer": 1,
+     "explanation": "It can make you sleepy, so do not drive."
+    }
+   ]
+  },
+  {
+   "id": "rd-24",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Building notice",
+   "japanese": "マンションからのお知らせ",
+   "tip": "Notices answer: what is happening, when, and what you must do. 〜ください lines are what the reader must do.",
+   "paragraphs": [
+    [
+     "エレベーター点検のお知らせ"
+    ],
+    [
+     "さくらマンションにお住まいの皆様"
+    ],
+    [
+     "下記の日時に、エレベーターの点検を行います。"
+    ],
+    [
+     "日時　六月十日（水）十時〜十五時"
+    ],
+    [
+     "点検中はエレベーターが使えませんので、階段をご利用ください。"
+    ],
+    [
+     "重い荷物の配達などは、ほかの日にしていただきますよう、お願いいたします。"
+    ],
+    [
+     "管理会社　グリーン住宅"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "このお知らせを見た住人がしたほうがいいことは何か。",
+     "options": [
+      "エレベーターの点検を手伝う",
+      "六月十日は階段を使わない",
+      "六月十日の昼間は重い荷物の配達を頼まない",
+      "管理会社に連絡する"
+     ],
+     "answer": 2,
+     "explanation": "They are asked to arrange deliveries of heavy items for another day."
+    },
+    {
+     "prompt": "六月十日の十六時にエレベーターは使えるか。",
+     "options": [
+      "使える",
+      "分からない",
+      "使えない",
+      "十七時まで使えない"
+     ],
+     "answer": 0,
+     "explanation": "The check runs from 10:00 to 15:00."
+    }
+   ]
+  },
+  {
+   "id": "rd-25",
+   "part": "r3",
+   "kind": "notice",
+   "title": "New rubbish rules",
+   "japanese": "ごみの出し方",
+   "tip": "Rubbish and community notices are full of conditions. Match each item to its day and rule.",
+   "paragraphs": [
+    [
+     "ごみの出し方が変わります"
+    ],
+    [
+     "四月から、ごみを出す日が次のように変わります。"
+    ],
+    [
+     "燃えるごみ　月曜日・木曜日"
+    ],
+    [
+     "プラスチック　水曜日"
+    ],
+    [
+     "瓶・缶　第一・第三金曜日"
+    ],
+    [
+     "ごみは朝八時までに出してください。"
+    ],
+    [
+     "前の日の夜に出さないでください。"
+    ],
+    [
+     "大きいごみ（家具など）は、市役所に電話で申し込んでください。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "四月から、プラスチックはいつ出すか。",
+     "options": [
+      "月曜日と木曜日",
+      "水曜日の夜",
+      "金曜日",
+      "水曜日の朝八時まで"
+     ],
+     "answer": 3,
+     "explanation": "プラスチック is Wednesday, and rubbish goes out by 8 a.m."
+    },
+    {
+     "prompt": "古い机を捨てたい人はどうするか。",
+     "options": [
+      "市役所に電話する",
+      "燃えるごみの日に出す",
+      "前の日の夜に出す",
+      "金曜日に出す"
+     ],
+     "answer": 0,
+     "explanation": "大きいごみ（家具など）は、市役所に電話で申し込んでください."
+    }
+   ]
+  },
+  {
+   "id": "rd-22",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Part-time job ad",
+   "japanese": "アルバイトの募集",
+   "tip": "A job ad lists the job, hours, pay and conditions (条件). Check the conditions against the person in the question.",
+   "paragraphs": [
+    [
+     "アルバイト募集　カフェ・さくら"
+    ],
+    [
+     "仕事　お店での接客、レジ"
+    ],
+    [
+     "時間　①七時〜十二時　②十二時〜十七時　③十七時〜二十二時"
+    ],
+    [
+     "一日三時間から、週二日からOK"
+    ],
+    [
+     "時給　千百円（二十二時以降は千三百円）"
+    ],
+    [
+     "条件　高校生不可、日本語で簡単な会話ができる方"
+    ],
+    [
+     "応募　お店に電話してから、履歴書を持ってきてください"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "このアルバイトができない人はどれか。",
+     "options": [
+      "週二日だけ働きたい大学生のBさん",
+      "朝だけ働きたいDさん",
+      "日本語で簡単な会話ができる留学生のCさん",
+      "高校生のAさん"
+     ],
+     "answer": 3,
+     "explanation": "条件：高校生不可."
+    },
+    {
+     "prompt": "応募したい人は、まず何をしなければならないか。",
+     "options": [
+      "履歴書を送る",
+      "面接を受ける",
+      "お店に電話する",
+      "お店に行く"
+     ],
+     "answer": 2,
+     "explanation": "お店に電話してから、履歴書を持ってきてください."
+    }
+   ]
+  },
+  {
+   "id": "rd-28",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Work email",
+   "japanese": "仕事のメール",
+   "tip": "Business emails are polite and long. The key request usually follows さて or つきましては.",
+   "paragraphs": [
+    [
+     "件名：見積書送付のお願い"
+    ],
+    [
+     "株式会社みなと　営業部　森様"
+    ],
+    [
+     "いつもお世話になっております。"
+    ],
+    [
+     "東和工業の小川です。"
+    ],
+    [
+     "先日はお忙しいところ、ありがとうございました。"
+    ],
+    [
+     "さて、お話しいただいた新しい机について、見積書をいただけないでしょうか。"
+    ],
+    [
+     "数は三十台で、来月二十日までに届けていただきたいと考えております。"
+    ],
+    [
+     "つきましては、今週の金曜日までにメールでお送りいただけますと幸いです。"
+    ],
+    [
+     "どうぞよろしくお願いいたします。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "小川さんが森さんにお願いしていることは何か。",
+     "options": [
+      "来月二十日に机を届ける",
+      "机を三十台買う",
+      "会社に来てもらう",
+      "金曜日までに見積書をメールで送る"
+     ],
+     "answer": 3,
+     "explanation": "つきましては、今週の金曜日までにメールでお送りいただけますと幸いです."
+    },
+    {
+     "prompt": "このメールから分かることはどれか。",
+     "options": [
+      "森さんは東和工業の人だ",
+      "机は今週届く",
+      "見積書はもう届いた",
+      "小川さんは机を三十台必要としている"
+     ],
+     "answer": 3,
+     "explanation": "数は三十台. Mori works at Minato; the quote has not arrived yet."
+    }
+   ]
+  },
+  {
+   "id": "rd-27",
+   "part": "r3",
+   "kind": "notice",
+   "title": "Reading a chart",
+   "japanese": "グラフを読む",
+   "tip": "Read the title and the units first. Then compare the bars the question asks about; ignore the rest.",
+   "paragraphs": [
+    [
+     "上のグラフは、二十代の人に休みの日にすることを聞いた結果である。"
+    ],
+    [
+     "一番多かったのは動画を見ることで、六割を超えた。"
+    ],
+    [
+     "読書は運動よりも少なかった。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "グラフから分かることはどれか。",
+     "options": [
+      "買い物をする人は半分を超えた",
+      "読書をする人が一番多い",
+      "運動をする人は読書をする人より少ない",
+      "友達と会う人は、運動する人より多い"
+     ],
+     "answer": 3,
+     "explanation": "41% meet friends and 23% exercise."
+    },
+    {
+     "prompt": "「六割を超えた」のはどれか。",
+     "options": [
+      "運動",
+      "動画を見る",
+      "買い物",
+      "友達と会う"
+     ],
+     "answer": 1,
+     "explanation": "Watching videos is 62%."
+    }
+   ],
+   "chart": {
+    "title": "休みの日にすること（二十代、複数回答）",
+    "unit": "%",
+    "rows": [
+     {
+      "label": "動画を見る",
+      "value": 62
+     },
+     {
+      "label": "買い物",
+      "value": 48
+     },
+     {
+      "label": "友達と会う",
+      "value": 41
+     },
+     {
+      "label": "運動",
+      "value": 23
+     },
+     {
+      "label": "読書",
+      "value": 15
+     }
+    ]
+   }
+  },
+  {
+   "id": "rd-29",
+   "part": "r4",
+   "kind": "short",
+   "title": "Short text 1",
+   "japanese": "内容理解（短文）１",
+   "tip": "Short text: about 150 to 200 characters, one question. Read the question first, then find the sentence that answers it.",
+   "paragraphs": [
+    [
+     "会社の近くに新しい図書館ができた。"
+    ],
+    [
+     "昼休みに行ってみると、思っていたより人が少なく、とても静かだった。"
+    ],
+    [
+     "雑誌や新聞も多く、窓の近くの席からは公園の緑が見える。"
+    ],
+    [
+     "これまで昼休みはいつもスマートフォンを見て過ごしていたが、これからは時々ここで本を読もうと思う。"
+    ],
+    [
+     "短い時間でも、気分が変わりそうだ。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "筆者はこれから昼休みをどう過ごそうと思っているか。",
+     "options": [
+      "図書館で仕事をする",
+      "時々図書館で本を読む",
+      "スマートフォンで雑誌を読む",
+      "毎日公園を散歩する"
+     ],
+     "answer": 1,
+     "explanation": "これからは時々ここで本を読もうと思う."
+    }
+   ]
+  },
+  {
+   "id": "rd-30",
+   "part": "r4",
+   "kind": "short",
+   "title": "Short text 2",
+   "japanese": "内容理解（短文）２",
+   "tip": "Watch for the writer's real point after しかし or ただ.",
+   "paragraphs": [
+    [
+     "料理教室の生徒の皆様へ"
+    ],
+    [
+     "来週の教室では、パンを作ります。"
+    ],
+    [
+     "材料はこちらで用意しますので、エプロンとタオルだけ持ってきてください。"
+    ],
+    [
+     "ただし、できたパンを持って帰りたい方は、入れ物も持ってきてください。"
+    ],
+    [
+     "教室は十時に始まります。"
+    ],
+    [
+     "時間に遅れないでくださいね。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "パンを持って帰りたい生徒は、何を持っていくか。",
+     "options": [
+      "エプロンとタオルと入れ物",
+      "材料とエプロン",
+      "エプロンだけ",
+      "入れ物だけ"
+     ],
+     "answer": 0,
+     "explanation": "Everyone brings an apron and towel; those taking bread home also bring a container."
+    }
+   ]
+  },
+  {
+   "id": "rd-31",
+   "part": "r4",
+   "kind": "short",
+   "title": "Short text 3",
+   "japanese": "内容理解（短文）３",
+   "tip": "In an opinion, separate what others say from what the writer thinks.",
+   "paragraphs": [
+    [
+     "「若い人は新聞を読まない」とよく言われる。"
+    ],
+    [
+     "たしかに、紙の新聞をとっている若い人は少ない。"
+    ],
+    [
+     "しかし、ニュースに関心がないわけではない。"
+    ],
+    [
+     "彼らはスマートフォンで、毎日たくさんのニュースを読んでいる。"
+    ],
+    [
+     "読む方法が変わっただけなのだ。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "筆者は若い人についてどう考えているか。",
+     "options": [
+      "スマートフォンを使いすぎだ",
+      "ニュースを読む方法が変わっただけだ",
+      "新聞をもっと読むべきだ",
+      "ニュースに関心がない"
+     ],
+     "answer": 1,
+     "explanation": "読む方法が変わっただけなのだ."
+    }
+   ]
+  },
+  {
+   "id": "rd-32",
+   "part": "r4",
+   "kind": "short",
+   "title": "Short text 4",
+   "japanese": "内容理解（短文）４",
+   "tip": "Notices in this question type often hide the answer in a condition: 〜場合は or 〜方は.",
+   "paragraphs": [
+    [
+     "図書館からのお知らせ"
+    ],
+    [
+     "本を返す日を過ぎてしまった方は、カウンターまでお持ちください。"
+    ],
+    [
+     "返却ポストには入れないでください。"
+    ],
+    [
+     "また、一週間以上遅れた場合は、その後二週間、本を借りることができません。"
+    ],
+    [
+     "ご注意ください。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "本を十日遅れて返した人はどうなるか。",
+     "options": [
+      "二週間、本が借りられない",
+      "返却ポストに入れる",
+      "お金を払う",
+      "一週間、本が借りられない"
+     ],
+     "answer": 0,
+     "explanation": "More than a week late means no borrowing for the next two weeks."
+    }
+   ]
+  },
+  {
+   "id": "rd-33",
+   "part": "r4",
+   "kind": "mid",
+   "title": "Mid-length text 1",
+   "japanese": "内容理解（中文）１",
+   "tip": "Mid-length text: about 350 characters and three questions, usually one per paragraph, in order.",
+   "paragraphs": [
+    [
+     "私の住んでいる町では、毎年秋に大きな祭りがある。"
+    ],
+    [
+     "三日間、町の人たちが通りに店を出し、夜には花火も上がる。"
+    ],
+    [
+     "子どものころは、この祭りが一年で一番の楽しみだった。"
+    ],
+    [
+     "ところが最近、祭りを手伝う人が減っている。"
+    ],
+    [
+     "若い人が町を出て都会で働くようになり、残っているのはお年寄りが多いからだ。"
+    ],
+    [
+     "去年は人が足りなくて、花火を上げることができなかった。"
+    ],
+    [
+     "そこで今年、町の人たちは近くの大学に協力をお願いした。"
+    ],
+    [
+     "学生たちは店の準備や道の案内を手伝ってくれ、花火も無事に上げることができた。"
+    ],
+    [
+     "学生の一人は「町の人と話せて、自分の町のように感じた」と話していた。"
+    ],
+    [
+     "祭りは町の人だけのものではなくなったが、それでいいのだと思う。"
+    ],
+    [
+     "大切なのは、この祭りが続いていくことなのだから。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "最近、祭りを手伝う人が減っているのはなぜか。",
+     "options": [
+      "花火が上げられなくなったから",
+      "祭りに人気がなくなったから",
+      "若い人が町を出ていったから",
+      "お年寄りが祭りを嫌いになったから"
+     ],
+     "answer": 2,
+     "explanation": "若い人が町を出て都会で働くようになり…."
+    },
+    {
+     "prompt": "今年の祭りはどうだったか。",
+     "options": [
+      "大学で祭りが行われた",
+      "人が足りず、花火が上がらなかった",
+      "町の人だけで準備した",
+      "学生が手伝い、花火も上がった"
+     ],
+     "answer": 3,
+     "explanation": "学生たちは…手伝ってくれ、花火も無事に上げることができた."
+    },
+    {
+     "prompt": "筆者の考えに合うものはどれか。",
+     "options": [
+      "町の外の人が手伝っても、祭りが続けばいい",
+      "祭りの日を減らしたほうがいい",
+      "学生に祭りを任せるべきだ",
+      "祭りは町の人だけでするべきだ"
+     ],
+     "answer": 0,
+     "explanation": "大切なのは、この祭りが続いていくこと."
+    }
+   ]
+  },
+  {
+   "id": "rd-34",
+   "part": "r4",
+   "kind": "mid",
+   "title": "Mid-length text 2",
+   "japanese": "内容理解（中文）２",
+   "tip": "Questions about a word or phrase (「〜」とあるが) are answered by the sentences right around it.",
+   "paragraphs": [
+    [
+     "最近、「歩きスマホ」が問題になっている。"
+    ],
+    [
+     "歩きながらスマートフォンを見ることだ。"
+    ],
+    [
+     "画面に集中すると、周りが見えなくなる。"
+    ],
+    [
+     "駅のホームから落ちたり、人とぶつかったりする事故も起きている。"
+    ],
+    [
+     "ある会社が調べたところ、歩きスマホをしていると、見える範囲がふだんの二十分の一ぐらいになるそうだ。"
+    ],
+    [
+     "本人は周りを見ているつもりでも、実際にはほとんど見えていないのである。"
+    ],
+    [
+     "では、どうすればいいのか。"
+    ],
+    [
+     "答えは簡単で、使うときは立ち止まればいい。"
+    ],
+    [
+     "急いでいるときほど、一度止まって画面を見たほうが、結局は安全で早いのではないだろうか。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "「歩きスマホ」が危ないのはなぜか。",
+     "options": [
+      "人に話しかけられるから",
+      "電車に乗り遅れるから",
+      "周りがほとんど見えなくなるから",
+      "スマートフォンが壊れるから"
+     ],
+     "answer": 2,
+     "explanation": "画面に集中すると、周りが見えなくなる; the view shrinks to about one twentieth."
+    },
+    {
+     "prompt": "「見ているつもりでも」とあるが、どういう意味か。",
+     "options": [
+      "見たくないのに見てしまう",
+      "見るのが好きだ",
+      "見ていると思っているが、本当は見えていない",
+      "見るつもりはない"
+     ],
+     "answer": 2,
+     "explanation": "The next words: 実際にはほとんど見えていない."
+    },
+    {
+     "prompt": "筆者はどうすればいいと言っているか。",
+     "options": [
+      "スマートフォンを使うときは立ち止まる",
+      "急いでいるときは使わない",
+      "ゆっくり歩きながら使う",
+      "スマートフォンを持たない"
+     ],
+     "answer": 0,
+     "explanation": "使うときは立ち止まればいい."
+    }
+   ]
+  },
+  {
+   "id": "rd-35",
+   "part": "r4",
+   "kind": "long",
+   "title": "Long text",
+   "japanese": "内容理解（長文）",
+   "tip": "Long text: about 550 characters and four questions. The last question asks for the writer's main idea, so leave time for the final paragraph.",
+   "paragraphs": [
+    [
+     "会社に入って三年目の春、私は初めて新しい社員の指導をすることになった。"
+    ],
+    [
+     "自分が教えられる立場から教える立場に変わるのは、うれしい反面、不安も大きかった。"
+    ],
+    [
+     "最初の一か月、私は自分が知っていることをできるだけ多く伝えようとした。"
+    ],
+    [
+     "仕事の手順、書類の書き方、お客様との話し方。"
+    ],
+    [
+     "毎日、メモを渡し、細かく説明した。"
+    ],
+    [
+     "ところが、新人の顔はだんだん暗くなっていった。"
+    ],
+    [
+     "ある日、彼が小さな声で「覚えることが多すぎて、何が大事なのか分かりません」と言った。"
+    ],
+    [
+     "その言葉を聞いて、私ははっとした。"
+    ],
+    [
+     "私は教えることに一生懸命で、彼が何を分かっていて、何に困っているのかを聞いていなかったのだ。"
+    ],
+    [
+     "それからは、説明する前にまず質問をするようにした。"
+    ],
+    [
+     "「今日はどの仕事が難しかった？",
+     "」と聞くと、彼は少しずつ自分の言葉で話してくれるようになった。"
+    ],
+    [
+     "困っていることが分かれば、教えるべきことは自然に決まる。"
+    ],
+    [
+     "一度に全部教えなくても、必要なときに必要なことを伝えればよかったのだ。"
+    ],
+    [
+     "半年たった今、彼は一人でお客様の対応ができるようになった。"
+    ],
+    [
+     "そして私も、人に教えることは、話すことより聞くことから始まるのだと学んだ。"
+    ],
+    [
+     "教えていたつもりが、実は私のほうが多くを教えてもらっていたのかもしれない。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "最初の一か月、筆者はどのように新人を指導したか。",
+     "options": [
+      "知っていることをできるだけ多く説明した",
+      "お客様の対応を一人でさせた",
+      "必要なことだけを教えた",
+      "新人に質問をたくさんさせた"
+     ],
+     "answer": 0,
+     "explanation": "自分が知っていることをできるだけ多く伝えようとした."
+    },
+    {
+     "prompt": "「はっとした」とあるが、筆者は何に気づいたのか。",
+     "options": [
+      "自分の説明が間違っていたこと",
+      "新人の分からないことや困っていることを聞いていなかったこと",
+      "メモが足りなかったこと",
+      "新人が仕事をやめたがっていること"
+     ],
+     "answer": 1,
+     "explanation": "The following sentence explains: 彼が何を分かっていて、何に困っているのかを聞いていなかった."
+    },
+    {
+     "prompt": "筆者は指導の方法をどのように変えたか。",
+     "options": [
+      "先輩に指導を頼んだ",
+      "メモを渡すのをやめた",
+      "説明の量を増やした",
+      "説明する前に、まず質問するようにした"
+     ],
+     "answer": 3,
+     "explanation": "説明する前にまず質問をするようにした."
+    },
+    {
+     "prompt": "この文章で筆者が一番言いたいことは何か。",
+     "options": [
+      "新人には一度に全部教えたほうがいい",
+      "人に教えることは、相手の話を聞くことから始まる",
+      "お客様の対応は難しい",
+      "三年目の社員は指導をするべきではない"
+     ],
+     "answer": 1,
+     "explanation": "人に教えることは、話すことより聞くことから始まる."
+    }
+   ]
+  },
+  {
+   "id": "rd-36",
+   "part": "r4",
+   "kind": "info",
+   "title": "Information search",
+   "japanese": "情報検索",
+   "tip": "Information search: about 600 characters of a pamphlet or ad, two questions. Underline the conditions in the question (day, age, budget) and check each option against them.",
+   "paragraphs": [
+    [
+     "ひかり市　市民センター　春の講座のご案内"
+    ],
+    [
+     "申し込みは三月一日から十五日まで（先着順）"
+    ],
+    [
+     "①はじめての料理　毎週火曜日　十時〜十二時　全四回　材料費　二千円"
+    ],
+    [
+     "対象：大人　定員：十二名"
+    ],
+    [
+     "②英会話（初級）　毎週木曜日　十九時〜二十時半　全八回　四千円"
+    ],
+    [
+     "対象：高校生以上　定員：二十名"
+    ],
+    [
+     "③親子で絵画　第二・第四土曜日　十時〜十一時半　全四回　千円（親子一組）"
+    ],
+    [
+     "対象：小学生とその保護者　定員：十組"
+    ],
+    [
+     "④やさしいヨガ　毎週土曜日　十四時〜十五時　全六回　三千円"
+    ],
+    [
+     "対象：大人　定員：十五名　※動きやすい服で参加してください"
+    ],
+    [
+     "申し込み方法：市民センターの受付か電話で申し込んでください。"
+    ],
+    [
+     "ひかり市に住んでいる方、またはひかり市の会社や学校に通っている方が対象です。"
+    ],
+    [
+     "料金は第一回の日に受付で払ってください。"
+    ]
+   ],
+   "questions": [
+    {
+     "prompt": "リンさんはひかり市の会社で働いている。平日は十八時まで仕事がある。リンさんが参加できる講座はどれか。",
+     "options": [
+      "②と④",
+      "①と②",
+      "①だけ",
+      "③と④"
+     ],
+     "answer": 0,
+     "explanation": "① is a weekday morning, ③ is for parents with a primary-school child. ② (Thursday 19:00) and ④ (Saturday) both fit."
+    },
+    {
+     "prompt": "講座に参加したい人がしなければならないことはどれか。",
+     "options": [
+      "インターネットで申し込む",
+      "三月十五日までに受付か電話で申し込み、料金は一回目に払う",
+      "申し込みと同時に料金を払う",
+      "三月一日に市民センターで料金を払う"
+     ],
+     "answer": 1,
+     "explanation": "Apply at reception or by phone between 1 and 15 March; pay at the first class."
+    }
+   ]
+  }
+ ]
+}

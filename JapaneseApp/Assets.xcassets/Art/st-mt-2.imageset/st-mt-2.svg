@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150"><rect x="0" y="0" width="200" height="150" rx="18" fill="#1d2447"/><circle cx="30" cy="20" r="1.8" fill="#fff8d0"/><circle cx="90" cy="14" r="1.8" fill="#fff8d0"/><circle cx="150" cy="26" r="1.8" fill="#fff8d0"/><circle cx="180" cy="10" r="1.8" fill="#fff8d0"/><path d="M0 140 L200 40 V132 Q200 150 182 150 H18 Q0 150 0 140 Z" fill="#3b4a78" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 136 L50 120 L40 108 L90 96 L80 84 L130 74" stroke="#c9ccd6" stroke-width="3" stroke-dasharray="5 6" fill="none"/><path d="M84 70 L40 96 L58 104 Z M130 52 L96 70 L110 80 Z" fill="#fff3a0" fill-opacity=".45"/><g transform="translate(84 72) scale(0.42)">
+<path d="M-21 64 Q-23 30 0 28 Q23 30 21 64 Z" fill="#3fa7a0" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="25" fill="#ffe1c8" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-26 4 Q-29 -29 0 -28 Q29 -29 26 4 Q22 -10 12 -14 Q6 -6 -2 -15 Q-12 -9 -26 4 Z" fill="#8a5a3a" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 -6 Q36 6 28 26" fill="none" stroke="#8a5a3a" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="-9" cy="5" rx="4.6" ry="6.4" fill="#2a2a38"/><ellipse cx="9" cy="5" rx="4.6" ry="6.4" fill="#2a2a38"/>
+<circle cx="-7.4" cy="2.6" r="1.9" fill="#fff"/><circle cx="10.6" cy="2.6" r="1.9" fill="#fff"/>
+<ellipse cx="-16" cy="13" rx="4.2" ry="2.4" fill="#ff8f9c" fill-opacity=".6"/><ellipse cx="16" cy="13" rx="4.2" ry="2.4" fill="#ff8f9c" fill-opacity=".6"/>
+<path d="M-4 14 Q0 18 4 14" stroke="#2a2a38" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+</g><g transform="translate(130 56) scale(0.42)">
+<path d="M-21 64 Q-23 30 0 28 Q23 30 21 64 Z" fill="#e5402f" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="25" fill="#ffe1c8" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-26 4 Q-29 -29 0 -28 Q29 -29 26 4 Q22 -10 12 -14 Q6 -6 -2 -15 Q-12 -9 -26 4 Z" fill="#2a2a38" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+<ellipse cx="-9" cy="5" rx="4.6" ry="6.4" fill="#2a2a38"/><ellipse cx="9" cy="5" rx="4.6" ry="6.4" fill="#2a2a38"/>
+<circle cx="-7.4" cy="2.6" r="1.9" fill="#fff"/><circle cx="10.6" cy="2.6" r="1.9" fill="#fff"/>
+<ellipse cx="-16" cy="13" rx="4.2" ry="2.4" fill="#ff8f9c" fill-opacity=".6"/><ellipse cx="16" cy="13" rx="4.2" ry="2.4" fill="#ff8f9c" fill-opacity=".6"/>
+<path d="M-4 14 Q0 18 4 14" stroke="#2a2a38" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+</g></svg>

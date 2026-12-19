@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8E4C1A2B3D5F60718293A4B8 /* MLXLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 8E4C1A2B3D5F60718293A4B6 /* MLXLLM */; };
+		8E4C1A2B3D5F60718293A4B9 /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 8E4C1A2B3D5F60718293A4B7 /* MLXLMCommon */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3BC42A8FDBA46C02345EF479 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31D5B3612BE2FAE69398B634 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4FCA35A21CB148596EA48530;
+			remoteInfo = JapaneseApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5D99D1B3B57B0566ACCE71F6 /* JapaneseApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JapaneseApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		816DD5C102EBC58622C892BD /* JapaneseAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JapaneseAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BA1DCD59809CD934B95775A6 /* JapaneseApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JapaneseApp;
+			sourceTree = "<group>";
+		};
+		7EBDF5952055A08A59930EE3 /* JapaneseAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JapaneseAppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		41A4BF515377AC7A0B392F69 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E4C1A2B3D5F60718293A4B8 /* MLXLLM in Frameworks */,
+				8E4C1A2B3D5F60718293A4B9 /* MLXLMCommon in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8A164BCF3AD1DAF8033D1D5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		40A1F1C17781B45F0A267CA2 = {
+			isa = PBXGroup;
+			children = (
+				BA1DCD59809CD934B95775A6 /* JapaneseApp */,
+				7EBDF5952055A08A59930EE3 /* JapaneseAppTests */,
+				6C26A1983E640EFAFA126792 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6C26A1983E640EFAFA126792 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5D99D1B3B57B0566ACCE71F6 /* JapaneseApp.app */,
+				816DD5C102EBC58622C892BD /* JapaneseAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4FCA35A21CB148596EA48530 /* JapaneseApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7535AD39B2EF5187AD8A5C05 /* Build configuration list for PBXNativeTarget "JapaneseApp" */;
+			buildPhases = (
+				37D2D6F8AF6634CDFFD884AD /* Sources */,
+				41A4BF515377AC7A0B392F69 /* Frameworks */,
+				4F0B110576F6A8285504AB85 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BA1DCD59809CD934B95775A6 /* JapaneseApp */,
+			);
+			name = JapaneseApp;
+			packageProductDependencies = (
+				8E4C1A2B3D5F60718293A4B6 /* MLXLLM */,
+				8E4C1A2B3D5F60718293A4B7 /* MLXLMCommon */,
+			);
+			productName = JapaneseApp;
+			productReference = 5D99D1B3B57B0566ACCE71F6 /* JapaneseApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5A1E4148D65E8107CE6A4A12 /* JapaneseAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2A318462275729F4F2C4342 /* Build configuration list for PBXNativeTarget "JapaneseAppTests" */;
+			buildPhases = (
+				0B2B68BEDA146BC97F4342FA /* Sources */,
+				C8A164BCF3AD1DAF8033D1D5 /* Frameworks */,
+				3D5BE75DD18F0AB3A44168F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6C9AA7447F98A0CEE2708556 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7EBDF5952055A08A59930EE3 /* JapaneseAppTests */,
+			);
+			name = JapaneseAppTests;
+			packageProductDependencies = (
+			);
+			productName = JapaneseAppTests;
+			productReference = 816DD5C102EBC58622C892BD /* JapaneseAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		31D5B3612BE2FAE69398B634 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4FCA35A21CB148596EA48530 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					5A1E4148D65E8107CE6A4A12 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 4FCA35A21CB148596EA48530;
+					};
+				};
+			};
+			buildConfigurationList = 7D0A19F9D74594D2C4DCA2D8 /* Build configuration list for PBXProject "JapaneseApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				hi,
+				kn,
+				ta,
+				te,
+				ne,
+				es,
+				fr,
+				de,
+				"pt-BR",
+				it,
+				id,
+				vi,
+				th,
+				ko,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 40A1F1C17781B45F0A267CA2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8E4C1A2B3D5F60718293A4B5 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6C26A1983E640EFAFA126792 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4FCA35A21CB148596EA48530 /* JapaneseApp */,
+				5A1E4148D65E8107CE6A4A12 /* JapaneseAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4F0B110576F6A8285504AB85 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D5BE75DD18F0AB3A44168F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		37D2D6F8AF6634CDFFD884AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0B2B68BEDA146BC97F4342FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6C9AA7447F98A0CEE2708556 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4FCA35A21CB148596EA48530 /* JapaneseApp */;
+			targetProxy = 3BC42A8FDBA46C02345EF479 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D89486901971512CBB122EC4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4AB762FAF4AB8AF1E4A023D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C60F53034477FDACDAA85EFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Senpai;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Senpai listens only while the mic button is on, to check your spoken Japanese. Your voice stays on your iPhone.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Senpai turns your spoken Japanese into text on your iPhone to check your speaking. Nothing is sent to a server.";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.JapaneseApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1295B8A4BB906493F5E47665 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Senpai;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Senpai listens only while the mic button is on, to check your spoken Japanese. Your voice stays on your iPhone.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Senpai turns your spoken Japanese into text on your iPhone to check your speaking. Nothing is sent to a server.";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.JapaneseApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		70A9A4073CE48C24A7F94E05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.JapaneseAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JapaneseApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JapaneseApp";
+			};
+			name = Debug;
+		};
+		2C7342BF9885B40BDF84497B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.JapaneseAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JapaneseApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JapaneseApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7D0A19F9D74594D2C4DCA2D8 /* Build configuration list for PBXProject "JapaneseApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D89486901971512CBB122EC4 /* Debug */,
+				4AB762FAF4AB8AF1E4A023D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7535AD39B2EF5187AD8A5C05 /* Build configuration list for PBXNativeTarget "JapaneseApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C60F53034477FDACDAA85EFB /* Debug */,
+				1295B8A4BB906493F5E47665 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2A318462275729F4F2C4342 /* Build configuration list for PBXNativeTarget "JapaneseAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70A9A4073CE48C24A7F94E05 /* Debug */,
+				2C7342BF9885B40BDF84497B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8E4C1A2B3D5F60718293A4B5 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 2.31.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E4C1A2B3D5F60718293A4B6 /* MLXLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E4C1A2B3D5F60718293A4B5 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLLM;
+		};
+		8E4C1A2B3D5F60718293A4B7 /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E4C1A2B3D5F60718293A4B5 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLMCommon;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 31D5B3612BE2FAE69398B634 /* Project object */;
+}

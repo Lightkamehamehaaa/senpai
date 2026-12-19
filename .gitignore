@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode user data and build output
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Signing: never commit these
+*.mobileprovision
+*.p12
+*.cer
+*.certSigningRequest
+
+# Local tools
+node_modules/
+__pycache__/
+*.pyc

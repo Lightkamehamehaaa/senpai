@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150"><rect x="0" y="0" width="200" height="150" rx="18" fill="#1d2447"/><path d="M0 110 V80 H24 V58 H48 V72 H70 V46 H96 V66 H120 V40 H146 V74 H170 V54 H200 V110 Z" fill="#3b4a78"/><rect x="30" y="66" width="5" height="6" fill="#ffe7a0"/><rect x="76" y="54" width="5" height="6" fill="#ffe7a0"/><rect x="126" y="50" width="5" height="6" fill="#ffe7a0"/><rect x="152" y="82" width="5" height="6" fill="#ffe7a0"/><rect x="178" y="64" width="5" height="6" fill="#ffe7a0"/><rect x="54" y="80" width="5" height="6" fill="#ffe7a0"/><rect x="104" y="74" width="5" height="6" fill="#ffe7a0"/><path d="M0 110 H200 V132 Q200 150 182 150 H18 Q0 150 0 132 Z" fill="#3b3550"/><g transform="translate(70 70) scale(0.6)">
+<path d="M-21 64 Q-23 30 0 28 Q23 30 21 64 Z" fill="#f4c34d" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="25" fill="#ffe1c8" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-26 4 Q-29 -29 0 -28 Q29 -29 26 4 Q22 -10 12 -14 Q6 -6 -2 -15 Q-12 -9 -26 4 Z" fill="#6b3d2e" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="-30" r="9" fill="#6b3d2e" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="-9" cy="5" rx="4.6" ry="6.4" fill="#2a2a38"/><ellipse cx="9" cy="5" rx="4.6" ry="6.4" fill="#2a2a38"/>
+<circle cx="-7.4" cy="2.6" r="1.9" fill="#fff"/><circle cx="10.6" cy="2.6" r="1.9" fill="#fff"/>
+<ellipse cx="-16" cy="13" rx="4.2" ry="2.4" fill="#ff8f9c" fill-opacity=".6"/><ellipse cx="16" cy="13" rx="4.2" ry="2.4" fill="#ff8f9c" fill-opacity=".6"/>
+<path d="M-4 14 Q0 18 4 14" stroke="#2a2a38" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+</g><rect x="96" y="96" width="40" height="22" rx="2" fill="#c9ccd6" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="140" y="80" width="20" height="34" rx="3" fill="#2a2a38" stroke="#2a2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="150" cy="94" r="7" fill="#f7b7c6"/></svg>

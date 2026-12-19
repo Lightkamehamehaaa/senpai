@@ -1,0 +1,658 @@
+{
+ "stories": [
+  {
+   "id": "st-01",
+   "level": "N5",
+   "title": "Hana and the black cat",
+   "japanese": "ハナとくろいねこ",
+   "summary": "A rainy evening, a lost cat and a new friend.",
+   "paragraphs": [
+    {
+     "art": "st-cat-1",
+     "sentences": [
+      "あめの日の夕方。",
+      "ハナがうちにかえるとちゅう、みちに小さいくろいねこがいた。",
+      "ぬれていて、すごくさむそう。",
+      "「だいじょうぶ？」"
+     ],
+     "english": "A rainy evening. On her way home, Hana found a small black cat on the road. It was soaked and looked really cold. \"Are you okay?\""
+    },
+    {
+     "art": "st-cat-2",
+     "sentences": [
+      "ハナはねこをうちにつれてかえった。",
+      "タオルでふいてあげて、ミルクも出した。",
+      "ねこはあっというまにぜんぶのんじゃった。",
+      "「おなか、すいてたんだね。」"
+     ],
+     "english": "Hana took the cat home. She dried it with a towel and put out some milk. The cat drank the lot in no time. \"You were hungry, weren't you?\""
+    },
+    {
+     "art": "st-cat-3",
+     "sentences": [
+      "つぎの日、ハナはポスターをかいた。",
+      "「このねこ、しりませんか？」",
+      "えきの前にはっておけば、だれか見てくれるかも。"
+     ],
+     "english": "The next day, Hana made a poster. \"Do you know this cat?\" If she put it up in front of the station, maybe someone would see it."
+    },
+    {
+     "art": "st-cat-4",
+     "sentences": [
+      "夕方、男の子がはしってきた。",
+      "「あっ、クロ！ぼくのねこだ！」",
+      "ねこもすぐに男の子のところへとんでいった。",
+      "その日から、ハナと男の子はともだちになった。"
+     ],
+     "english": "In the evening, a boy came running. \"Oh, Kuro! That's my cat!\" The cat shot straight over to the boy. From that day on, Hana and the boy were friends."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "ハナはねこに何をあげた？",
+     "options": [
+      "みず",
+      "さかな",
+      "パン",
+      "ミルク"
+     ],
+     "answer": 3,
+     "explanation": "Paragraph 2 says ミルクも出した, she put out milk for it."
+    },
+    {
+     "prompt": "ハナはどこにポスターをはった？",
+     "options": [
+      "こうえん",
+      "えきの前",
+      "がっこうの前",
+      "うちの前"
+     ],
+     "answer": 1,
+     "explanation": "Paragraph 3 says えきの前にはっておけば, she put it up in front of the station."
+    },
+    {
+     "prompt": "クロはだれのねこ？",
+     "options": [
+      "男の子のねこ",
+      "ハナのねこ",
+      "ハナのおかあさんのねこ",
+      "えきの人のねこ"
+     ],
+     "answer": 0,
+     "explanation": "The boy shouts ぼくのねこだ, so Kuro is his cat."
+    }
+   ]
+  },
+  {
+   "id": "st-02",
+   "level": "N5",
+   "title": "My first summer festival",
+   "japanese": "はじめてのなつまつり",
+   "summary": "Ken goes to a summer festival with his grandmother.",
+   "paragraphs": [
+    {
+     "art": "st-fes-1",
+     "sentences": [
+      "八月、ケンはおばあちゃんとなつまつりに行った。",
+      "ケンはあおいゆかた。",
+      "ちょうちんがいっぱいで、すごくきれいだった。"
+     ],
+     "english": "In August, Ken went to a summer festival with his grandma. Ken wore a blue yukata. There were lanterns everywhere, and it was so pretty."
+    },
+    {
+     "art": "st-fes-2",
+     "sentences": [
+      "まずはたこやき。",
+      "「あつっ！」",
+      "でも、めちゃくちゃおいしい。",
+      "ケンはあっというまに六こたべちゃった。"
+     ],
+     "english": "First up, takoyaki. \"Ow, hot!\" But it was seriously good. Ken ate six in no time."
+    },
+    {
+     "art": "st-fes-3",
+     "sentences": [
+      "つぎはきんぎょすくい。",
+      "三かいやったけど、ぜんぶだめ。",
+      "「ざんねん。はい、一ぴきどうぞ。」",
+      "おみせの人がわらって、きんぎょを一ぴきくれた。"
+     ],
+     "english": "Next, goldfish scooping. He had three goes, and missed every time. \"Bad luck. Here, have one.\" The stall owner laughed and gave him a goldfish."
+    },
+    {
+     "art": "st-fes-4",
+     "sentences": [
+      "よる、空に大きいはなびが上がった。",
+      "「きれいだねえ。」とおばあちゃん。",
+      "「らいねんもまた来ようね！」とケンが言った。"
+     ],
+     "english": "At night, big fireworks went up into the sky. \"Aren't they lovely,\" said Grandma. \"Let's come again next year!\" said Ken."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "ケンはだれとまつりに行った？",
+     "options": [
+      "おばあちゃん",
+      "おかあさん",
+      "ともだち",
+      "せんせい"
+     ],
+     "answer": 0,
+     "explanation": "Paragraph 1 says おばあちゃんとなつまつりに行った."
+    },
+    {
+     "prompt": "たこやきはどうだった？",
+     "options": [
+      "つめたかった",
+      "あまかった",
+      "あつかったけど、おいしかった",
+      "たかかった"
+     ],
+     "answer": 2,
+     "explanation": "Paragraph 2: あつっ！でも、めちゃくちゃおいしい. Hot, but really tasty."
+    },
+    {
+     "prompt": "ケンはどうやってきんぎょをもらった？",
+     "options": [
+      "おばあちゃんがかった",
+      "ともだちがくれた",
+      "三かいめにすくった",
+      "おみせの人がくれた"
+     ],
+     "answer": 3,
+     "explanation": "He missed all three goes, and the stall owner gave him one: きんぎょを一ぴきくれた."
+    }
+   ]
+  },
+  {
+   "id": "st-03",
+   "level": "N4",
+   "title": "The forgotten umbrella",
+   "japanese": "わすれた傘",
+   "summary": "Yuki leaves something precious on a crowded train.",
+   "paragraphs": [
+    {
+     "art": "st-umb-1",
+     "sentences": [
+      "朝、ユキは青い傘を持って電車に乗った。",
+      "電車はぎゅうぎゅうで、とても座れそうにない。"
+     ],
+     "english": "In the morning, Yuki got on the train with her blue umbrella. It was packed, and there was no way she was getting a seat."
+    },
+    {
+     "art": "st-umb-2",
+     "sentences": [
+      "会社の前まで来て、はっとした。",
+      "「あれ、傘は？」",
+      "電車の中に置いてきちゃったんだ。",
+      "去年の誕生日に、おじいちゃんがくれた傘なのに。"
+     ],
+     "english": "When she got to the front of her office, it hit her. \"Wait, where's my umbrella?\" She had left it on the train. The one her grandpa gave her for her birthday last year."
+    },
+    {
+     "art": "st-umb-3",
+     "sentences": [
+      "昼休み、ユキは駅の忘れ物センターに電話した。",
+      "「青い傘なんですけど、小さい鈴がついてて…」声が少しふるえていた。"
+     ],
+     "english": "At lunchtime, Yuki rang the station's lost and found. \"It's a blue umbrella, with a little bell on it...\" Her voice was shaking a bit."
+    },
+    {
+     "art": "st-umb-4",
+     "sentences": [
+      "夕方、駅に行くと、駅員さんが傘を持ってきてくれた。",
+      "「この鈴の音ですぐ分かりましたよ。」",
+      "「よかった…本当にありがとうございます！」",
+      "ユキは何度も頭を下げた。"
+     ],
+     "english": "When she got to the station that evening, a station worker brought the umbrella out. \"We knew it was yours straight away from the bell.\" \"Oh, thank goodness... Thank you so much!\" Yuki bowed again and again."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "ユキはどうして電車で座れなかった？",
+     "options": [
+      "電車が込んでいたから",
+      "席がこわれていたから",
+      "傘を持っていたから",
+      "すぐ降りたから"
+     ],
+     "answer": 0,
+     "explanation": "Paragraph 1: 電車はぎゅうぎゅうで, the train was packed."
+    },
+    {
+     "prompt": "青い傘はだれからのプレゼント？",
+     "options": [
+      "おばあちゃん",
+      "おじいちゃん",
+      "駅員さん",
+      "会社の人"
+     ],
+     "answer": 1,
+     "explanation": "Paragraph 2: 去年の誕生日に、おじいちゃんがくれた傘."
+    },
+    {
+     "prompt": "駅員さんはどうしてすぐ分かった？",
+     "options": [
+      "鈴の音がしたから",
+      "色が赤かったから",
+      "ユキの写真があったから",
+      "名前が書いてあったから"
+     ],
+     "answer": 0,
+     "explanation": "The worker says この鈴の音ですぐ分かりました, the bell gave it away."
+    }
+   ]
+  },
+  {
+   "id": "st-04",
+   "level": "N4",
+   "title": "Sunrise on the mountain",
+   "japanese": "山の上の朝日",
+   "summary": "Two friends climb through the night to see the sun come up.",
+   "paragraphs": [
+    {
+     "art": "st-mt-1",
+     "sentences": [
+      "夏休み、リクとソラは高い山に登ることにした。",
+      "夕方には山小屋に着いたけど、夜はびっくりするほど寒かった。"
+     ],
+     "english": "Over the summer holidays, Riku and Sora decided to climb a high mountain. They made it to the mountain hut by evening, but the night was shockingly cold."
+    },
+    {
+     "art": "st-mt-2",
+     "sentences": [
+      "朝の三時に起きて、ライトをつけて出発。",
+      "しばらくして、ソラが止まった。",
+      "「もう無理、歩けないよ。」",
+      "「あとちょっとだって。がんばろう！」とリク。"
+     ],
+     "english": "They got up at three in the morning, switched on their lights and set off. After a while, Sora stopped. \"I can't do it, I can't walk any more.\" \"It's just a bit further. Come on!\" said Riku."
+    },
+    {
+     "art": "st-mt-3",
+     "sentences": [
+      "五時ごろ、やっと頂上に着いた。",
+      "雲の向こうから、赤い太陽がゆっくり出てくる。",
+      "空がだんだんオレンジ色に変わっていった。"
+     ],
+     "english": "At about five, they finally reached the top. A red sun slowly rose from behind the clouds. The sky gradually turned orange."
+    },
+    {
+     "art": "st-mt-4",
+     "sentences": [
+      "二人は夢中で写真をとった。",
+      "「来てよかったね。」",
+      "ソラはにっこり笑った。",
+      "さっきまでの「無理」は、もうどこにもなかった。"
+     ],
+     "english": "They snapped photo after photo. \"I'm so glad we came,\" Sora said with a big smile. All that \"I can't do it\" from before was long gone."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "二人は何時に起きた？",
+     "options": [
+      "五時",
+      "七時",
+      "夕方",
+      "三時"
+     ],
+     "answer": 3,
+     "explanation": "Paragraph 2: 朝の三時に起きて."
+    },
+    {
+     "prompt": "「もう無理、歩けないよ。」と言ったのはだれ？",
+     "options": [
+      "リク",
+      "二人とも",
+      "ソラ",
+      "山小屋の人"
+     ],
+     "answer": 2,
+     "explanation": "Sora stops and says it. Riku is the one cheering her on."
+    },
+    {
+     "prompt": "山の上で、空は何色になった？",
+     "options": [
+      "黒",
+      "白",
+      "青",
+      "オレンジ色"
+     ],
+     "answer": 3,
+     "explanation": "Paragraph 3: 空がだんだんオレンジ色に変わっていった."
+    }
+   ]
+  },
+  {
+   "id": "st-05",
+   "level": "N3",
+   "title": "Grandmother's notebook",
+   "japanese": "祖母のノート",
+   "summary": "An old recipe book holds one simple secret.",
+   "paragraphs": [
+    {
+     "art": "st-nb-1",
+     "sentences": [
+      "祖母の家を片付けていたら、古いノートが出てきた。",
+      "表紙には「家族のごはん」。",
+      "開いてみると、祖母のレシピがびっしり書いてあった。"
+     ],
+     "english": "While I was clearing out my grandmother's house, an old notebook turned up. On the cover: \"Meals for the family.\" When I opened it, it was packed with her recipes."
+    },
+    {
+     "art": "st-nb-2",
+     "sentences": [
+      "私の大好きだったみそ汁のページもある。",
+      "材料の横に、赤いペンで「だしは急がないこと」。",
+      "じゃあ、その通りにやってみようか。",
+      "私はゆっくり作ってみることにした。"
+     ],
+     "english": "There was the page for the miso soup I loved. Next to the ingredients, in red pen: \"Never rush the stock.\" Well then, why not do just that? I decided to make it slowly."
+    },
+    {
+     "art": "st-nb-3",
+     "sentences": [
+      "一口飲んだとたん、涙が出そうになった。",
+      "これだ。",
+      "子どものころに飲んでいた、あの味。",
+      "特別な材料なんて何もない。",
+      "ひみつは、時間をかけることだけだったんだ。"
+     ],
+     "english": "The moment I took a sip, I almost cried. This was it. The taste I grew up with. No special ingredient at all. The only secret was taking your time."
+    },
+    {
+     "art": "st-nb-4",
+     "sentences": [
+      "その夜、母にも作ってあげた。",
+      "「あ、おばあちゃんの味だ。」",
+      "母はうれしそうに笑った。",
+      "私はノートの最後のページに、自分のレシピを一つ書き足した。"
+     ],
+     "english": "That night I made it for my mum too. \"Oh, it tastes like Grandma's.\" She smiled, looking so happy. On the last page of the notebook, I added one recipe of my own."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "ノートの表紙には何と書いてあった？",
+     "options": [
+      "だしは急がないこと",
+      "祖母の日記",
+      "家族のごはん",
+      "みそ汁の作り方"
+     ],
+     "answer": 2,
+     "explanation": "Paragraph 1: 表紙には「家族のごはん」. The red-pen note was inside, on the soup page."
+    },
+    {
+     "prompt": "みそ汁のひみつは何だった？",
+     "options": [
+      "時間をかけること",
+      "たくさんの塩",
+      "赤いみそ",
+      "特別な材料"
+     ],
+     "answer": 0,
+     "explanation": "Paragraph 3 says there was no special ingredient: ひみつは、時間をかけることだけだった."
+    },
+    {
+     "prompt": "「私」は最後に何をした？",
+     "options": [
+      "ノートに自分のレシピを書いた",
+      "新しいノートを買った",
+      "祖母に電話した",
+      "ノートを母にあげた"
+     ],
+     "answer": 0,
+     "explanation": "The last sentence: ノートの最後のページに、自分のレシピを一つ書き足した."
+    }
+   ]
+  },
+  {
+   "id": "st-06",
+   "level": "N3",
+   "title": "The little bookshop",
+   "japanese": "商店街の小さな本屋",
+   "summary": "A shop about to close finds a new reason to stay open.",
+   "paragraphs": [
+    {
+     "art": "st-shop-1",
+     "sentences": [
+      "田中さん、七十歳。",
+      "商店街で小さな本屋をやって、もう四十年になる。",
+      "でも最近はお客さんもめっきり減って、そろそろ店を閉めようかと考えていた。"
+     ],
+     "english": "Mr Tanaka is seventy. He has run a little bookshop in the shopping street for forty years now. But customers have really dropped off lately, and he had been thinking it might be time to close."
+    },
+    {
+     "art": "st-shop-2",
+     "sentences": [
+      "そんなある日、近所の小学生が何人かやって来た。",
+      "「夏休みの宿題で読む本、探してるんです。」",
+      "田中さんは一人一人の話を聞いて、ぴったりの本を選んであげた。"
+     ],
+     "english": "Then one day, a few kids from the local primary school came in. \"We're looking for books to read for our summer homework.\" Mr Tanaka listened to each of them and picked out just the right book."
+    },
+    {
+     "art": "st-shop-3",
+     "sentences": [
+      "それを見ていた高校生のミナが言った。",
+      "「おすすめの本に、手書きのカードつけたらどうですか？絶対いいと思う。」",
+      "二人は一緒に百枚のカードを書いた。"
+     ],
+     "english": "Mina, a high school student who had been watching, said, \"Why don't you put handwritten cards on the books you recommend? I really think it'd work.\" Together they wrote a hundred cards."
+    },
+    {
+     "art": "st-shop-4",
+     "sentences": [
+      "カードの写真がネットで広まって、遠くからもお客さんが来るようになった。",
+      "田中さんは閉店のお知らせのかわりに、「読書会、毎週土曜日」という紙を店の前にはった。"
+     ],
+     "english": "Photos of the cards spread online, and people started coming from far away. Instead of a closing notice, Mr Tanaka put up a sign out the front: \"Book club, every Saturday.\""
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "田中さんはどうして店を閉めようと考えていた？",
+     "options": [
+      "ミナに言われたから",
+      "店が古くなったから",
+      "年をとって病気になったから",
+      "お客さんが減ったから"
+     ],
+     "answer": 3,
+     "explanation": "Paragraph 1: お客さんもめっきり減って, customers had really dropped off."
+    },
+    {
+     "prompt": "手書きのカードを考えたのはだれ？",
+     "options": [
+      "小学生",
+      "ミナ",
+      "お客さん",
+      "田中さん"
+     ],
+     "answer": 1,
+     "explanation": "In paragraph 3, Mina suggests it: 手書きのカードつけたらどうですか."
+    },
+    {
+     "prompt": "最後に、田中さんは何をはった？",
+     "options": [
+      "カードの写真",
+      "読書会のお知らせ",
+      "宿題のリスト",
+      "閉店のお知らせ"
+     ],
+     "answer": 1,
+     "explanation": "閉店のお知らせのかわりに means instead of the closing notice, he put up the book club sign."
+    }
+   ]
+  },
+  {
+   "id": "st-07",
+   "level": "N2",
+   "title": "Letters from the lighthouse",
+   "japanese": "灯台の手紙",
+   "summary": "Letters addressed to the sea arrive at a lighthouse no one works at.",
+   "paragraphs": [
+    {
+     "art": "st-lh-1",
+     "sentences": [
+      "港町のはずれに、今はもう誰も働いていない灯台がある。",
+      "その郵便受けに、月に一通、手紙が届くようになった。",
+      "あて先は「海へ」とだけ。",
+      "裏には「どなたでも読んでください」と書いてあった。"
+     ],
+     "english": "At the edge of a port town stands a lighthouse where nobody works any more. A letter started turning up in its mailbox once a month. It was addressed simply \"To the sea\". On the back it said, \"Anyone may read this.\""
+    },
+    {
+     "art": "st-lh-2",
+     "sentences": [
+      "手紙を集めていたのは、郵便局員の湊だった。",
+      "勝手に開けていいものか、しばらく迷った。",
+      "それでも思い切って一通目を開けてみると、海の色や風の匂いが、季節ごとに丁寧につづられていた。"
+     ],
+     "english": "The one collecting the letters was Minato, a postal worker. He wasn't sure he should open them, and hesitated for a while. But when he finally worked up the nerve to open the first one, he found the colour of the sea and the smell of the wind, set down with care, season by season."
+    },
+    {
+     "art": "st-lh-3",
+     "sentences": [
+      "やがて湊は、書いているのがかつての灯台守だと知る。",
+      "目を悪くして灯台を離れてからも、「言葉で海を照らしたい」と、ずっと書き続けていたらしい。"
+     ],
+     "english": "Eventually Minato found out the writer was the lighthouse's old keeper. Even after his failing eyesight forced him to leave, he had kept on writing, wanting \"to light up the sea with words.\""
+    },
+    {
+     "art": "st-lh-4",
+     "sentences": [
+      "この話が町に広まり、年に一度、灯台に明かりをともす祭りが生まれた。",
+      "その夜、湊は初めて返事を書いた。",
+      "「あなたの言葉、ちゃんと届いていますよ。」"
+     ],
+     "english": "Word spread through the town, and a festival was born where the lighthouse is lit once a year. That night, Minato wrote back for the first time. \"Your words are getting through, you know.\""
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "手紙のあて先には何と書かれていた？",
+     "options": [
+      "湊へ",
+      "海へ",
+      "灯台守へ",
+      "町の人へ"
+     ],
+     "answer": 1,
+     "explanation": "Paragraph 1: あて先は「海へ」とだけ."
+    },
+    {
+     "prompt": "湊が一通目を開けたときの気持ちに近いものはどれ？",
+     "options": [
+      "開けたくなかったので、開けなかった",
+      "仕事だから何も考えずに開けた",
+      "すぐに楽しく開けた",
+      "迷ったが、思い切って開けた"
+     ],
+     "answer": 3,
+     "explanation": "しばらく迷った, then それでも思い切って開けてみた: he hesitated, then worked up the nerve."
+    },
+    {
+     "prompt": "灯台守はどうして手紙を書き続けていた？",
+     "options": [
+      "祭りを始めたかったから",
+      "目の病気を治したかったから",
+      "郵便局で働きたかったから",
+      "言葉で海を照らしたかったから"
+     ],
+     "answer": 3,
+     "explanation": "Paragraph 3 quotes his reason: 「言葉で海を照らしたい」."
+    }
+   ]
+  },
+  {
+   "id": "st-08",
+   "level": "N2",
+   "title": "The ten-year promise",
+   "japanese": "十年後の約束",
+   "summary": "A time capsule, a sakura tree and a letter to a future self.",
+   "paragraphs": [
+    {
+     "art": "st-tc-1",
+     "sentences": [
+      "卒業式の日、ユイとカイは校庭の桜の木の下にタイムカプセルを埋めた。",
+      "「十年後の今日、ここで開けようね。」",
+      "「おう、約束な。」",
+      "そして二人は、別々の道を歩き出した。"
+     ],
+     "english": "On graduation day, Yui and Kai buried a time capsule under the cherry tree in the schoolyard. \"Let's open it right here, ten years from today.\" \"Yeah, it's a promise.\" And with that, they went their separate ways."
+    },
+    {
+     "art": "st-tc-2",
+     "sentences": [
+      "十年後。",
+      "ユイは東京でデザイナーをしていた。",
+      "毎日がばたばたで、約束のことなんてすっかり忘れていた。",
+      "そこへ母から一枚の写真が届く。",
+      "満開の、あの桜だった。"
+     ],
+     "english": "Ten years later. Yui was working as a designer in Tokyo. Every day was a whirlwind, and she'd completely forgotten the promise. Then a photo arrived from her mother. That cherry tree, in full bloom."
+    },
+    {
+     "art": "st-tc-3",
+     "sentences": [
+      "あわてて新幹線に飛び乗り、学校に着いたのは夕方。",
+      "桜の木の下では、カイがスコップを持って待っていた。",
+      "「来ないかと思ったよ。」",
+      "そう言いながら、彼はうれしそうに笑っていた。"
+     ],
+     "english": "She jumped on the bullet train in a panic, and it was evening by the time she got to the school. Under the cherry tree, Kai was waiting with a shovel. \"I thought you weren't coming.\" He said it with a happy grin."
+    },
+    {
+     "art": "st-tc-4",
+     "sentences": [
+      "カプセルの中には、十八歳の自分からの手紙。",
+      "「夢、あきらめてないよね？」",
+      "たった一行を、ユイは何度も読み返した。",
+      "明日からまた、がんばれそうな気がした。"
+     ],
+     "english": "Inside the capsule was a letter from her eighteen-year-old self. \"You haven't given up on your dream, right?\" Just one line, and Yui read it over and over. She felt like she could give it her all again, starting tomorrow."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "ユイはどうして約束を思い出した？",
+     "options": [
+      "カレンダーに書いてあったから",
+      "母から桜の写真が届いたから",
+      "カイから電話があったから",
+      "学校から手紙が来たから"
+     ],
+     "answer": 1,
+     "explanation": "Paragraph 2: 母から一枚の写真が届く。満開の、あの桜だった."
+    },
+    {
+     "prompt": "カイの様子として正しいものはどれ？",
+     "options": [
+      "とても怒っていた",
+      "もう帰ってしまっていた",
+      "カプセルを先に開けていた",
+      "うれしそうに笑っていた"
+     ],
+     "answer": 3,
+     "explanation": "Paragraph 3: 彼はうれしそうに笑っていた, he was grinning happily."
+    },
+    {
+     "prompt": "手紙を書いたのはだれ？",
+     "options": [
+      "学校の先生",
+      "十八歳のユイ",
+      "ユイの母",
+      "カイ"
+     ],
+     "answer": 1,
+     "explanation": "十八歳の自分からの手紙: a letter from her own eighteen-year-old self."
+    }
+   ]
+  }
+ ]
+}
