@@ -2,9 +2,12 @@
 
 A free, open-source iPhone and iPad app for learning Japanese from JLPT N5 to N2, with a study deer who helps along the way.
 
-<!-- Screenshots: add your own PNGs to docs/screenshots/ and list them here, for example:
-![Home](docs/screenshots/home.png) ![Lesson](docs/screenshots/lesson.png) ![Chat](docs/screenshots/chat.png)
--->
+<p>
+  <img src="docs/screenshots/upload-6bb3aa7355376434.png" alt="Chatting with the study deer in Japanese" width="280">
+  <img src="docs/screenshots/upload-d2736eb79ccc4d17.png" alt="The stamp book of study milestones" width="280">
+</p>
+
+Website: https://lightkamehamehaaa.github.io/senpai/
 
 **Senpai isn't on the App Store.** iPhones can only install apps from the App Store, TestFlight or a Mac running Xcode, so to use Senpai you build it onto your own iPhone with a Mac. The steps are below, and a free Apple ID is enough.
 
@@ -19,7 +22,7 @@ Want a look first? Open `demo/index.html` in any web browser. It's the web versi
 - Speaking practice, checked by Apple's on-device speech recognition
 - Chat with the deer: guided chats on every phone, and free AI chat on the phone itself (Apple Intelligence, or an optional free model download on other iPhones)
 - Study streaks, a study dot grid, stamps and a weekly summary
-- 16 interface languages (lessons are in English)
+- App menus in English and 16 other languages (lessons are in English)
 
 Everything runs on the device. The app has no accounts, ads, analytics or tracking.
 
@@ -69,14 +72,14 @@ Press **⌘5** to see the list of issues and click the first red one. Xcode ofte
 | `JapaneseAppTests/` | Unit tests |
 | `ContentSource/` | The lesson sources and the scripts that build the JSON in `Resources` |
 | `demo/` | The web version |
-| `docs/` | Developer notes and reading checks |
+| `docs/` | The website (GitHub Pages), developer notes and reading checks |
 | `LICENSES/` | Full licence texts |
 
 To change lessons, edit `ContentSource` and run `node ContentSource/generate.js` (needs Node.js). See `docs/DEVELOPMENT.md` for more.
 
 ## Privacy
 
-Progress, settings and your voice stay on the device. Speech is turned into text on the iPhone itself. The only internet use is the optional free AI download from Hugging Face. The full policy is in the app under Settings › Privacy.
+Progress, settings and your voice stay on the device. Speech is turned into text on the iPhone itself. The only internet use is the optional free AI download from Hugging Face. The full policy is in the app under Settings › Privacy and on the web at https://lightkamehamehaaa.github.io/senpai/privacy.html.
 
 ## Licence and credits
 
