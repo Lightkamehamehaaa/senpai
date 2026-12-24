@@ -23,5 +23,6 @@ JLPT levels are used to describe difficulty only. Senpai is not affiliated with 
 ## Links
 
 - [Website](https://lightkamehamehaaa.github.io/senpai/): what the app does and how to get it
+- [Web demo](https://lightkamehamehaaa.github.io/senpai/demo/): try Senpai in any browser without a Mac or Xcode
 - [Privacy policy](https://lightkamehamehaaa.github.io/senpai/privacy.html)
 - [Source code and install guide](https://github.com/Lightkamehamehaaa/senpai): README with step-by-step build instructions

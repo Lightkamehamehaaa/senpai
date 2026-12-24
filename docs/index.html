@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Senpai: free Japanese learning app for iPhone and iPad (JLPT N5 to N2)</title>
-<meta name="claude:search" content="Home page for Senpai, a free open-source iPhone and iPad app for learning Japanese from hiragana to JLPT N2. It lists what the app teaches, how to build it with Xcode, its privacy approach and its credits. Bright blue page with a cartoon study deer.">
 <meta name="description" content="Senpai is a free, open-source app for learning Japanese on iPhone and iPad: hiragana, katakana, 1,116 kanji with stroke order, spaced-repetition flashcards, grammar and reading from JLPT N5 to N2. No ads or accounts.">
 <link rel="canonical" href="https://lightkamehamehaaa.github.io/senpai/">
 <meta property="og:type" content="website">
@@ -30,8 +29,11 @@
  "url": "https://lightkamehamehaaa.github.io/senpai/",
  "image": "https://lightkamehamehaaa.github.io/senpai/assets/upload-ad31b5828a082945.png",
  "screenshot": [
-  "https://raw.githubusercontent.com/Lightkamehamehaaa/senpai/main/docs/screenshots/upload-56c9fc0ca1dbf0cf.png",
-  "https://raw.githubusercontent.com/Lightkamehamehaaa/senpai/main/docs/screenshots/upload-6ab0dcafb2277e81.png"
+  "https://lightkamehamehaaa.github.io/senpai/screenshots/upload-56c9fc0ca1dbf0cf.png",
+  "https://lightkamehamehaaa.github.io/senpai/screenshots/upload-6ab0dcafb2277e81.png",
+  "https://lightkamehamehaaa.github.io/senpai/screenshots/upload-d66e7c65a582d2a9.png",
+  "https://lightkamehamehaaa.github.io/senpai/screenshots/upload-6bb3aa7355376434.png",
+  "https://lightkamehamehaaa.github.io/senpai/screenshots/upload-d2736eb79ccc4d17.png"
  ],
  "operatingSystem": "iOS 18 or later",
  "applicationCategory": "EducationalApplication",
@@ -78,7 +80,7 @@
    "name": "Which JLPT levels does Senpai cover?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "N5 to N2: 1,116 kanji, 951 words and 177 grammar points, plus N3 reading passages and an N5 mock test. JLPT levels are used to describe difficulty only."
+    "text": "N5 to N2: 1,116 kanji, 951 words and 177 grammar points, plus 8 short stories, 36 reading passages (including N3 exam practice), 6 guided chats (N5 to N3) and an N5 mock test. JLPT levels are used to describe difficulty only."
    }
   },
   {
@@ -94,7 +96,7 @@
    "name": "How do the flashcards work?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "They use spaced repetition (the FSRS method), which brings each card back just before you are likely to forget it."
+    "text": "They use spaced repetition (FSRS) to bring each card back just before you would forget it."
    }
   },
   {
@@ -102,7 +104,7 @@
    "name": "Does Senpai work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Lessons, flashcards, reading and speech checks all run on the device. Only the optional free AI model download needs the internet."
+    "text": "Yes. Everything works offline, except the optional download of a free AI model on iPhones without Apple Intelligence."
    }
   },
   {
@@ -110,7 +112,7 @@
    "name": "Can I get Senpai from the App Store?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Not yet. For now you build it onto your own iPhone or iPad with Xcode on a Mac, using a free Apple ID. The step-by-step guide is on GitHub."
+    "text": "Not yet. You can try the interactive web demo in any browser, or build the iOS app onto your own iPhone or iPad with Xcode on a Mac using a free Apple ID."
    }
   }
  ]
@@ -123,10 +125,13 @@
 <body>
 <nav>
   <a class="brand" href="./"><img src="assets/upload-636d57927a686963.png" alt="" width="36" height="36">Senpai</a>
-  <a href="#inside">What's inside</a>
-  <a href="#get">Get it</a>
-  <a href="privacy.html">Privacy</a>
-  <a href="https://github.com/Lightkamehamehaaa/senpai">GitHub</a>
+  <div class="nav-links">
+    <a href="#inside">Inside</a>
+    <a href="demo/">Demo</a>
+    <a href="#get">Get it</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://github.com/Lightkamehamehaaa/senpai">GitHub</a>
+  </div>
 </nav>
 
 <header class="hero band">
@@ -135,10 +140,10 @@
       <h1>Senpai</h1>
       <p class="lead">Learn Japanese on your iPhone or iPad, from your first hiragana to JLPT N2, with a study deer to keep you going.</p>
       <div class="btns">
-        <a class="btn gold" href="https://github.com/Lightkamehamehaaa/senpai">Get the code on GitHub</a>
-        <a class="btn ghost" href="#get">How to install</a>
+        <a class="btn gold" href="demo/">Try the web demo</a>
+        <a class="btn ghost" href="https://github.com/Lightkamehamehaaa/senpai">Get the code on GitHub</a>
       </div>
-      <p class="note">Free and open source. No ads, no accounts. Not on the App Store yet.</p>
+      <p class="note">Free and open source. No ads, no accounts. Not on the App Store yet — <a href="#get">how to install on iPhone</a>.</p>
     </div>
     <img class="deer" src="assets/upload-ce8034e1ca2a5b75.png" alt="Senpai's deer mascot waving hello" width="512" height="512">
   </div>
@@ -154,13 +159,36 @@
       <div><b>177</b><span>grammar points</span></div>
       <div><b>36</b><span>reading passages</span></div>
     </div>
+    <p class="coverage">Across JLPT levels: 154 kanji units (N5–N2) · words: N5 252, N4 188, N3 263, N2 248 · grammar: N5 38, N4 47, N3 40, N2 52 · 8 short stories · 6 guided chats (N5–N3) · N3-style exam reading · N5 mock test.</p>
     <div class="grid">
       <div><h3>Kana from day one</h3><p>Hiragana and katakana with stroke-order animations and printable practice sheets.</p></div>
       <div><h3>Kanji with both readings</h3><p>On'yomi, kun'yomi, example words and stroke order for every kanji.</p></div>
       <div><h3>Flashcards that space themselves</h3><p>Spaced repetition (FSRS) brings each card back just before you'd forget it.</p></div>
       <div><h3>Grammar you can practise</h3><p>Every grammar point has quizzes and exercises, plus an N5 mock test.</p></div>
-      <div><h3>Reading with help on tap</h3><p>N3 passages and short illustrated stories, with furigana and rōmaji when you need them.</p></div>
+      <div><h3>Reading with help on tap</h3><p>36 reading passages (including N3 exam practice) and 8 illustrated stories, with furigana and rōmaji when you need them.</p></div>
       <div><h3>Speak and chat</h3><p>Speaking practice checked on the phone, and chats with the deer. Free AI chat runs on the phone itself.</p></div>
+    </div>
+    <div class="shots" aria-label="App screenshots">
+      <figure>
+        <img src="screenshots/upload-56c9fc0ca1dbf0cf.png" alt="Senpai Home screen showing daily goal, study days and Continue N5" width="600" height="1227" loading="lazy">
+        <figcaption>Home &amp; daily goal</figcaption>
+      </figure>
+      <figure>
+        <img src="screenshots/upload-6ab0dcafb2277e81.png" alt="Flashcard for 水 (みず, water) with example sentence" width="600" height="1227" loading="lazy">
+        <figcaption>Spaced flashcards</figcaption>
+      </figure>
+      <figure>
+        <img src="screenshots/upload-d66e7c65a582d2a9.png" alt="Animated stroke order view for the kanji 水" width="600" height="1227" loading="lazy">
+        <figcaption>Kanji stroke order</figcaption>
+      </figure>
+      <figure>
+        <img src="screenshots/upload-6bb3aa7355376434.png" alt="Japanese conversation chat with the study deer mascot" width="600" height="1217" loading="lazy">
+        <figcaption>Deer chat</figcaption>
+      </figure>
+      <figure>
+        <img src="screenshots/upload-d2736eb79ccc4d17.png" alt="Stamp book showing milestone badges for streaks, words, kanji and reading" width="600" height="1115" loading="lazy">
+        <figcaption>Milestone stamps</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -189,11 +217,14 @@
       <li><div><b>Download the code</b> from GitHub and open <code>JapaneseApp.xcodeproj</code>.</div></li>
       <li><div><b>Sign in and run.</b> Pick your Apple ID under Signing, plug in your iPhone and press ⌘R.</div></li>
     </ol>
-    <div class="btns"><a class="btn gold" href="https://github.com/Lightkamehamehaaa/senpai#readme">Full step-by-step guide</a></div>
+    <div class="btns">
+      <a class="btn gold" href="https://github.com/Lightkamehamehaaa/senpai#readme">Full step-by-step guide</a>
+      <a class="btn outline" href="demo/">No Mac? Try the web demo</a>
+    </div>
     <div class="need">
       <b>What you need</b>
       <ul>
-        <li>A Mac with Apple silicon that runs Xcode 26 or later</li>
+        <li>A Mac with Apple silicon that runs Xcode 26 or later (tested on Xcode 27)</li>
         <li>An iPhone or iPad on iOS 18 or later, and a cable</li>
         <li>A free Apple ID. With a free ID the app needs rebuilding every 7 days, and your progress stays.</li>
         <li>For the built-in AI tutor: an iPhone with Apple Intelligence. Other iPhones can download a free AI model in the app's settings.</li>
@@ -206,11 +237,11 @@
   <div class="wrap">
     <h2>Questions</h2>
     <details><summary>Is Senpai free?</summary><p>Yes. Senpai is free and open source under the MIT licence, with no ads and no accounts.</p></details>
-    <details><summary>Which JLPT levels does Senpai cover?</summary><p>N5 to N2: 1,116 kanji, 951 words and 177 grammar points, plus N3 reading passages and an N5 mock test. JLPT levels are used to describe difficulty only.</p></details>
+    <details><summary>Which JLPT levels does Senpai cover?</summary><p>N5 to N2: 1,116 kanji, 951 words and 177 grammar points, plus 8 short stories, 36 reading passages (including N3 exam practice), 6 guided chats (N5 to N3) and an N5 mock test. JLPT levels are used to describe difficulty only.</p></details>
     <details><summary>Does Senpai teach kanji stroke order?</summary><p>Yes. Every kana and kanji has an animated stroke order, built on KanjiVG data, and you can print kana practice sheets.</p></details>
-    <details><summary>How do the flashcards work?</summary><p>They use spaced repetition (the FSRS method), which brings each card back just before you are likely to forget it.</p></details>
-    <details><summary>Does Senpai work offline?</summary><p>Yes. Lessons, flashcards, reading and speech checks all run on the device. Only the optional free AI model download needs the internet.</p></details>
-    <details><summary>Can I get Senpai from the App Store?</summary><p>Not yet. For now you build it onto your own iPhone or iPad with Xcode on a Mac, using a free Apple ID. The step-by-step guide is on GitHub.</p></details>
+    <details><summary>How do the flashcards work?</summary><p>They use spaced repetition (FSRS) to bring each card back just before you'd forget it.</p></details>
+    <details><summary>Does Senpai work offline?</summary><p>Yes. Everything works offline, except the optional download of a free AI model on iPhones without Apple Intelligence.</p></details>
+    <details><summary>Can I get Senpai from the App Store?</summary><p>Not yet. You can <a href="demo/">try the interactive web demo</a> in any browser, or build the iOS app onto your own iPhone or iPad with Xcode on a Mac using a free Apple ID.</p></details>
   </div>
 </section>
 </main>
@@ -218,13 +249,14 @@
 <footer class="band">
   <div class="wrap">
     <div class="links">
+      <a href="demo/">Web demo</a>
       <a href="privacy.html">Privacy</a>
       <a href="https://github.com/Lightkamehamehaaa/senpai">Code</a>
       <a href="https://github.com/Lightkamehamehaaa/senpai/blob/HEAD/LICENSE">Licence</a>
       <a href="https://github.com/Lightkamehamehaaa/senpai/blob/HEAD/CREDITS.md">Credits</a>
     </div>
-    <p>© 2026 Moosa Baig. Senpai's code and content are under the MIT licence. Kanji and kana stroke order data is adapted from <a href="https://kanjivg.tagaini.net">KanjiVG</a> by Ulrich Apel, under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Spaced repetition uses the FSRS formulas from the open-spaced-repetition project (MIT).</p>
-    <p>JLPT levels describe difficulty only. Senpai is not made, approved or endorsed by the Japan Foundation or Japan Educational Exchanges and Services, by any textbook publisher, or by Apple. Apple, iPhone, iPad, Xcode and Apple Intelligence are trademarks of Apple Inc.</p>
+    <p>© 2026 Moosa Baig. Senpai's own code, lessons, art and audio are shared under the <a href="https://github.com/Lightkamehamehaaa/senpai/blob/HEAD/LICENSE">MIT licence</a>. Kanji and kana stroke order comes from <a href="https://kanjivg.tagaini.net">KanjiVG</a> by Ulrich Apel (only stroke paths and number positions kept; shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). Flashcard spacing uses formulas from <a href="https://github.com/open-spaced-repetition">open-spaced-repetition</a> (MIT).</p>
+    <p>JLPT levels describe difficulty only; Senpai is not made or endorsed by the JLPT organisers. Apple, iPhone, iPad, Mac, Xcode and Apple Intelligence are trademarks of Apple Inc.</p>
   </div>
 </footer>
 </body>

@@ -17,7 +17,7 @@ final class KanjiTests: XCTestCase {
         XCTAssertEqual(content.kanji(level: .n2).count, 330)
         XCTAssertEqual(content.kanjiUnits(level: .n5).count, 12)
         XCTAssertEqual(content.kanjiUnits(level: .n4).count, 20)
-        XCTAssertEqual(content.kanjiUnits(level: .n3).count, 68)
+        XCTAssertEqual(content.kanjiUnits(level: .n3).count, 56)
         XCTAssertEqual(content.kanjiUnits(level: .n2).count, 66)
         XCTAssertEqual(Set(content.kanji.map(\.id)).count, 1116, "ids are unique")
         for level in Level.allCases {

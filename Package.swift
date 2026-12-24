@@ -1,4 +1,4 @@
-// swift-tools-version: 5.9
+// swift-tools-version: 6.0
 // Lets you run the core logic tests from Terminal with `swift test`.
 // The app itself is built from JapaneseApp.xcodeproj.
 import PackageDescription
@@ -35,5 +35,6 @@ let package = Package(
             dependencies: ["JapaneseCore"],
             path: "JapaneseAppTests"
         )
-    ]
+    ],
+    swiftLanguageModes: [.v5]
 )
