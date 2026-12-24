@@ -6,7 +6,7 @@ Senpai's own code, lesson text, example sentences, stories, chats, quizzes, mock
 
 | What | Where | Licence | What it asks |
 |---|---|---|---|
-| Kanji and kana stroke order data, adapted from [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel | `JapaneseApp/Resources/strokes.json`, `ContentSource/strokes.js`, and the copy built into `demo/index.html` | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Credit the author, link the licence, say what changed, and share changed versions of the data under the same licence. Changes: only the stroke paths and stroke-number positions were kept and repacked into one file. The app shows this credit in Settings › Credits, under every stroke-order drawing and on every page of the kana practice sheets. Keep all three. |
+| Kanji and kana stroke order data, adapted from [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel | `JapaneseApp/Resources/strokes.json`, `ContentSource/strokes.js`, and the copies built into `demo/index.html` and `docs/demo/index.html` | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Credit the author, link the licence, say what changed, and share changed versions of the data under the same licence. Changes: only the stroke paths and stroke-number positions were kept and repacked into one file. The app shows this credit in Settings › Credits, under every stroke-order drawing and on every page of the kana practice sheets. Keep all three. |
 | FSRS-4.5 formulas and default weights, from [open-spaced-repetition](https://github.com/open-spaced-repetition) | `JapaneseApp/Core/SRSEngine.swift` (code written for this project from the published formulas) | MIT | Keep the notice: `LICENSES/FSRS-MIT.txt`. |
 
 ## Downloaded when you build (not in this repository)

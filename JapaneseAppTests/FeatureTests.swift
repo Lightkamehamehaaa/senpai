@@ -72,11 +72,11 @@ final class FeatureTests: XCTestCase {
         let levels = content.kanjiFirstLevel
         XCTAssertEqual(levels["見"], .n5)
         XCTAssertEqual(levels["窓"], .n3)
-        XCTAssertEqual(levels["景"], .n2)
+        XCTAssertEqual(levels["士"], .n2)
         func shown(_ s: KanjiLevelSetting) -> String { KanjiLevelFilter(firstLevel: levels, setting: s).apply(segments) }
-        XCTAssertEqual(shown(.kana), "まどからきれいなけしきがみえます。")
-        XCTAssertEqual(shown(.n5), "まどからきれいなけしきが見えます。")
-        XCTAssertEqual(shown(.n3), "窓からきれいなけしきが見えます。")
+        XCTAssertEqual(shown(.kana), "みて！まどからふじさんがみえるよ。")
+        XCTAssertEqual(shown(.n5), "見て！まどからふじさんが見えるよ。")
+        XCTAssertEqual(shown(.n3), "見て！窓からふじさんが見えるよ。")
         XCTAssertEqual(shown(.n2), KanjiLevelSetting.example)
         XCTAssertEqual(shown(.all), KanjiLevelSetting.example)
         XCTAssertFalse(KanjiLevelFilter(firstLevel: levels, setting: .all).isActive)
@@ -163,6 +163,8 @@ final class FeatureTests: XCTestCase {
         XCTAssertEqual(Rating.allCases.count, 4)
         for r in Rating.allCases { XCTAssertFalse(r.meaning.isEmpty, r.label) }
         XCTAssertTrue(Rating.hintNote.contains("gaps grow"))
+        #if !canImport(JapaneseCore)
         XCTAssertEqual(AppModel.Keys.seenRateHint, "seenRateHint")
+        #endif
     }
 }

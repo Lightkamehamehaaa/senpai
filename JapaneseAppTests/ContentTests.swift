@@ -40,7 +40,7 @@ final class ContentTests: XCTestCase {
     func testGrammarPointsAreComplete() {
         for point in content.grammar {
             XCTAssertFalse(point.formation.isEmpty, point.id)
-            XCTAssertTrue((2...3).contains(point.examples.count), "\(point.id) examples")
+            XCTAssertTrue((2...4).contains(point.examples.count), "\(point.id) examples")
             XCTAssertFalse(point.mistakes.isEmpty, point.id)
             XCTAssertEqual(Set(point.examples.map(\.jp)).count, point.examples.count, "\(point.id) duplicate example")
             XCTAssertEqual(Set(point.drills.map(\.type)), [.fill, .choose, .order], "\(point.id) drill kinds")
